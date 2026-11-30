@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:17:55.232Z",
+ "updatedAt": "2026-11-30T10:20:58.713Z",
  "areas": [
   {
    "id": "penale",
@@ -42,6 +42,12 @@
    "label": "Recupero crediti ed esecuzioni",
    "count": 0,
    "url": "api/crediti.json"
+  },
+  {
+   "id": "patrocinio",
+   "label": "Patrocinio a spese dello Stato",
+   "count": 1,
+   "url": "api/patrocinio.json"
   },
   {
    "id": "famiglia",

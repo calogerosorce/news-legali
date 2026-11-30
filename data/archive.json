@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:17:55.232Z",
+ "updatedAt": "2026-11-30T10:20:58.713Z",
  "items": [
   {
    "id": "ade-n2332026defce5fe5362aa2ec4c1a806acc1185c",
@@ -2041,7 +2041,8 @@
    "url": "https://www.cortedicassazione.it/it/qsp_dettaglio.page?contentId=QSP51224",
    "date": "2026-10-29",
    "areas": [
-    "penale"
+    "penale",
+    "patrocinio"
    ],
    "weight": 2,
    "firstSeen": "2026-11-26T11:32:37.636Z",

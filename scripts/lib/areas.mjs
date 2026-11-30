@@ -103,6 +103,14 @@ export const AREAS = {
       '!espropriazione forzata', '!pignoramento presso terzi', '!vendita forzata', '!azione revocatoria',
     ],
   },
+  patrocinio: {
+    label: 'Patrocinio a spese dello Stato',
+    keywords: [
+      '!patrocinio a spese dello stato', '!gratuito patrocinio', '!patrocinio gratuito', '!ammissione al patrocinio',
+      '!spese di giustizia', '!testo unico sulle spese di giustizia', '!difensore d\'ufficio', '!difesa d\'ufficio',
+      '!non abbienti', '!liquidazione dei compensi al difensore', '!limite di reddito per l\'ammissione',
+    ],
+  },
   famiglia: {
     label: 'Famiglia e minori',
     keywords: [
