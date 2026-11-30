@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-11-30T10:17:42.145Z",
+ "updatedAt": "2026-11-30T10:17:55.232Z",
  "items": [
+  {
+   "id": "ade-n2332026defce5fe5362aa2ec4c1a806acc1185c",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Articolo 11, comma 1, lettera d), legge 27 luglio 2000, n. 212 – applicazione delle limitazioni di cui all'articolo 172, comma 7, del TUIR – limite del valore contabile del patrimonio netto (risposta n. 233)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10443592/Risposta+n.+233_2026/defce5fe-5362-aa2e-c4c1-a806acc1185c",
+   "date": "2026-11-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-11-30T10:17:55.232Z"
+  },
   {
    "id": "gu-26G00239",
    "source": "gu-sg",
