@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T16:03:01.247Z",
+ "updatedAt": "2026-11-30T16:03:19.789Z",
  "totalItems": 134,
  "ai": {
   "enabled": false,
@@ -10,71 +10,71 @@
    "id": "gu-sg",
    "label": "Gazzetta Ufficiale",
    "url": "https://www.gazzettaufficiale.it/30giorni/serie_generale",
-   "lastOk": "2026-11-30T14:00:42.297Z",
+   "lastOk": "2026-11-30T16:03:19.789Z",
    "lastCount": 2,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-11-30T14:00:42.297Z"
+   "lastAttempt": "2026-11-30T16:03:19.789Z"
   },
   {
    "id": "gu-s1",
    "label": "Corte costituzionale (G.U. 1ª S.S.)",
    "url": "https://www.gazzettaufficiale.it/30giorni/corte_costituzionale",
-   "lastOk": "2026-11-30T14:00:42.297Z",
+   "lastOk": "2026-11-30T16:03:19.789Z",
    "lastCount": 13,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-11-30T14:00:42.297Z"
+   "lastAttempt": "2026-11-30T16:03:19.789Z"
   },
   {
    "id": "cass-pen",
    "label": "Cassazione penale",
    "url": "https://www.cortedicassazione.it/it/giurisprudenza_penale.page",
    "lastOk": "2026-11-30T14:00:42.297Z",
-   "lastCount": 12,
+   "lastCount": 0,
    "lastAdded": 0,
-   "lastError": null,
-   "lastAttempt": "2026-11-30T14:00:42.297Z"
+   "lastError": "Nessuna notizia estratta (layout cambiato?)",
+   "lastAttempt": "2026-11-30T16:03:19.789Z"
   },
   {
    "id": "cass-civ",
    "label": "Cassazione civile",
    "url": "https://www.cortedicassazione.it/it/giurisprudenza_civile.page",
    "lastOk": "2026-11-30T14:00:42.297Z",
-   "lastCount": 15,
+   "lastCount": 0,
    "lastAdded": 0,
-   "lastError": null,
-   "lastAttempt": "2026-11-30T14:00:42.297Z"
+   "lastError": "Nessuna notizia estratta (layout cambiato?)",
+   "lastAttempt": "2026-11-30T16:03:19.789Z"
   },
   {
    "id": "curia",
    "label": "Corte di giustizia UE",
    "url": "https://curia.europa.eu/site/rss.jsp?lang=it&secondLang=en",
-   "lastOk": "2026-11-30T14:00:42.297Z",
+   "lastOk": "2026-11-30T16:03:19.789Z",
    "lastCount": 8,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-11-30T14:00:42.297Z"
+   "lastAttempt": "2026-11-30T16:03:19.789Z"
   },
   {
    "id": "ade",
    "label": "Agenzia delle Entrate",
    "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=0753fcb1-1a42-4f8c-f40d-02793c6aefb4",
-   "lastOk": "2026-11-30T14:00:42.297Z",
+   "lastOk": "2026-11-30T16:03:19.789Z",
    "lastCount": 20,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-11-30T14:00:42.297Z"
+   "lastAttempt": "2026-11-30T16:03:19.789Z"
   },
   {
    "id": "abf",
    "label": "Arbitro Bancario Finanziario",
    "url": "https://www.arbitrobancariofinanziario.it/footer/rss/index.html",
-   "lastOk": "2026-11-30T14:00:42.297Z",
+   "lastOk": "2026-11-30T16:03:19.789Z",
    "lastCount": 4,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-11-30T14:00:42.297Z"
+   "lastAttempt": "2026-11-30T16:03:19.789Z"
   }
  ]
 }
