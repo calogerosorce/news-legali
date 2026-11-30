@@ -1,5 +1,6 @@
 {
   "_istruzioni": "Un profilo per ogni studio cliente. 'aree' = materie seguite (penale, civile, famiglia, lavoro, tributario, amministrativo, immigrazione, professione, ue, generale). Modificando qui le aree, il sito del cliente si aggiorna da solo senza toccare il suo HTML. 'escludi' (facoltativo) = aree da non mostrare, salvo che la notizia riguardi anche la prima area.",
+  "salvatore-camonita": { "nome": "Studio Legale Salvatore Camonita (Paternò)", "aree": ["civile", "lavoro", "tributario", "crediti", "famiglia", "successioni", "penale"] },
   "daniela-dagostino": { "nome": "Studio Legale Daniela D'Agostino", "aree": ["famiglia", "civile", "penale", "patrocinio"], "escludi": ["lavoro"] },
   "valeria-parrino": { "nome": "Studio Legale Valeria Parrino (Santo Stefano Quisquina)", "aree": ["civile", "crediti", "famiglia", "successioni"], "escludi": ["lavoro"] },
   "antonino-alessi": { "nome": "Studio Legale Antonino Cristofero Alessi (Riposto)", "aree": ["infortunistica", "civile", "penale", "amministrativo", "lavoro", "crediti"] },
