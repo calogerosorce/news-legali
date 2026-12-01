@@ -1,6 +1,92 @@
 {
- "updatedAt": "2026-11-30T16:03:19.789Z",
+ "updatedAt": "2026-12-01T05:55:32.101Z",
  "items": [
+  {
+   "id": "gu-26G00244",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto-legge",
+   "title": "Disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonchè in materia di società pubbliche.",
+   "subtitle": "Decreto-legge 30 novembre 2026, n. 220 — G.U. Serie Generale n. 279 del 30-11-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG",
+   "date": "2026-11-30",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO-LEGGE 30 novembre 2026, n. 220 Disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonchè in materia di società pubbliche.",
+   "_fa": [],
+   "firstSeen": "2026-12-01T05:55:32.101Z"
+  },
+  {
+   "id": "gu-26A06206",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Modalità e criteri di costituzione, alimentazione e gestione dell'Archivio nazionale dei lavoratori esposti alle radiazioni ionizzanti, nonchè modalità di accesso al predetto Archivio da parte dell'ISIN, delle altre…",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - comunicato — G.U. Serie Generale n. 279 del 30-11-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06206/SG",
+   "date": "2026-11-30",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI COMUNICATO Modalità e criteri di costituzione, alimentazione e gestione dell'Archivio nazionale dei lavoratori esposti alle radiazioni ionizzanti, nonchè modalità di accesso al predetto Archivio da parte dell'ISIN, delle altre autorità di vigilanza e delle amministrazioni dello Stato interessate per le specifiche finalità istituzionali.",
+   "_fa": [],
+   "firstSeen": "2026-12-01T05:55:32.101Z"
+  },
+  {
+   "id": "gu-26A06207",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Approvazione delle modifiche al regolamento per l'attuazione delle attività di previdenza adottate dal consiglio di indirizzo generale dell'Ente nazionale di previdenza ed assistenza per gli psicologi, con delibera n…",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - comunicato — G.U. Serie Generale n. 279 del 30-11-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06207/SG",
+   "date": "2026-11-30",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI COMUNICATO Approvazione delle modifiche al regolamento per l'attuazione delle attività di previdenza adottate dal consiglio di indirizzo generale dell'Ente nazionale di previdenza ed assistenza per gli psicologi, con delibera n. 02/2026 in data 23 aprile 2026.",
+   "_fa": [],
+   "firstSeen": "2026-12-01T05:55:32.101Z"
+  },
+  {
+   "id": "ade-n23520269ec6527d7bbd0cd97d575412a7adb3e9",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Tassazione degli incrementi retributivi dei rinnovi contrattuali –importi a titolo di arretrati, quota di incremento incorporata nella nuova retribuzione tabellare di riferimento, quota della specifica componente della retribuzione (SCR)…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10443592/Risposta+n.+235_2026/9ec6527d-7bbd-0cd9-7d57-5412a7adb3e9",
+   "date": "2026-11-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-01T05:55:32.101Z"
+  },
+  {
+   "id": "ade-n2342026e6abfcc364a1ed40a6d1c5f0c4b88920",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Perdita volontaria da parte di una SSD della qualifica di società sportiva dilettantistica e continuazione come s.r.l. ordinaria – Obbligo di devoluzione del patrimonio (risposta n. 234)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10443592/Risposta+n.+234_2026/e6abfcc3-64a1-ed40-a6d1-c5f0c4b88920",
+   "date": "2026-11-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-01T05:55:32.101Z"
+  },
   {
    "id": "ade-n2332026defce5fe5362aa2ec4c1a806acc1185c",
    "source": "ade",
