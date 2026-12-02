@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T05:55:32.101Z",
+ "updatedAt": "2026-12-02T03:08:12.720Z",
  "areas": [
   {
    "id": "penale",
@@ -10,13 +10,13 @@
   {
    "id": "civile",
    "label": "Civile",
-   "count": 17,
+   "count": 18,
    "url": "api/civile.json"
   },
   {
    "id": "bancario",
    "label": "Bancario e finanziario",
-   "count": 4,
+   "count": 5,
    "url": "api/bancario.json"
   },
   {
@@ -64,7 +64,7 @@
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 36,
+   "count": 39,
    "url": "api/tributario.json"
   },
   {
@@ -94,7 +94,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 23,
+   "count": 24,
    "url": "api/generale.json"
   }
  ]

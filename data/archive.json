@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-01T05:55:32.101Z",
+ "updatedAt": "2026-12-02T03:08:12.720Z",
  "items": [
+  {
+   "id": "gu-26G00243",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare…",
+   "subtitle": "Legge 30 novembre 2026, n. 221 — G.U. Serie Generale n. 280 del 01-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG",
+   "date": "2026-12-01",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 30 novembre 2026, n. 221 Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.",
+   "_fa": [],
+   "firstSeen": "2026-12-02T03:08:12.720Z"
+  },
+  {
+   "id": "cass-SZC53990",
+   "source": "cass-civ",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. civ.",
+   "title": "Irap - Intermediari finanziari - Base imponibile - Commissione di istruttoria veloce - Inclusione - Principio espresso ai sensi dell’art. 363-bis c.p.c..",
+   "subtitle": "Quinta sezione tributaria civile — Sentenza n. 30516 del 30/11/2026",
+   "summary": "Tributi",
+   "url": "https://www.cortedicassazione.it/it/civile_dettaglio.page?contentId=SZC53990",
+   "date": "2026-12-01",
+   "areas": [
+    "civile",
+    "bancario",
+    "tributario"
+   ],
+   "weight": 2,
+   "_ct": "Tributi Irap - Intermediari finanziari - Base imponibile - Commissione di istruttoria veloce - Inclusione - Principio espresso ai sensi dell’art. 363-bis c.p.c..",
+   "_fa": [
+    "civile"
+   ],
+   "firstSeen": "2026-12-02T03:08:12.720Z"
+  },
+  {
+   "id": "ade-n2362026279fd6d2d92c4cf11d9834609ec0d098",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Regime di esenzione delle plusvalenze derivanti dalla cessione di partecipazioni in start up innovative previsto dall'articolo 14 del d.l. n. 73 del 2021 – portata del rinvio agli investimenti di cui agli articoli 29 e 29–bis del d.l. n…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+236_2026/279fd6d2-d92c-4cf1-1d98-34609ec0d098",
+   "date": "2026-12-01",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-02T03:08:12.720Z"
+  },
+  {
+   "id": "ade-aggioperrafforzarelassistenzaalleimprese",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "ZES Unica, intesa tra Dipartimento per il Sud e Agenzia delle entrate. Scambio di informazioni e monitoraggio per rafforzare l’assistenza alle imprese (comunicato stampa)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/-/zes-unica-intesa-tra-dipartimento-per-il-sud-e-agenzia-delle-entrate.-scambio-di-informazioni-e-monitoraggio-per-rafforzare-l-assistenza-alle-imprese",
+   "date": "2026-12-01",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-02T03:08:12.720Z"
+  },
   {
    "id": "gu-26G00244",
    "source": "gu-sg",
