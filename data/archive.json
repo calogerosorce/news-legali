@@ -1,6 +1,48 @@
 {
- "updatedAt": "2026-12-02T14:43:42.567Z",
+ "updatedAt": "2026-12-02T14:43:59.167Z",
  "items": [
+  {
+   "id": "cass-SZP54044",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Iscrizione nel registro delle notizie di reato - Tempestività - Istanza di retrodatazione avanzata unitamente alla richiesta di riesame - Provvedimento del tribunale del riesame - Ricorribilità per cassazione - Sussistenza - Ragioni.",
+   "subtitle": "Quinta sezione penale — Sentenza n. 42232 ud. 28/10/2026 - deposito del 01/12/2026",
+   "summary": "Indagini preliminari",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54044",
+   "date": "2026-12-02",
+   "areas": [
+    "penale"
+   ],
+   "weight": 2,
+   "_ct": "Indagini preliminari Iscrizione nel registro delle notizie di reato - Tempestività - Istanza di retrodatazione avanzata unitamente alla richiesta di riesame - Provvedimento del tribunale del riesame - Ricorribilità per cassazione - Sussistenza - Ragioni.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-02T14:43:59.167Z"
+  },
+  {
+   "id": "cass-SZC54035",
+   "source": "cass-civ",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenze Cass. civ.",
+   "title": "Lavoro subordinato - Omissione contributiva - Azione del lavoratore per la regolarizzazione della posizione assicurativa - Litisconsorzio necessario con l’ente previdenziale - Esclusione.",
+   "subtitle": "Sezioni Unite civile — Sentenze Nr. 30625, Nr. 30630 del 01/12/2026",
+   "summary": "Avvocato e procuratore",
+   "url": "https://www.cortedicassazione.it/it/civile_dettaglio.page?contentId=SZC54035",
+   "date": "2026-12-02",
+   "areas": [
+    "civile",
+    "lavoro",
+    "professione"
+   ],
+   "weight": 2,
+   "_ct": "Avvocato e Procuratore Lavoro subordinato - Omissione contributiva - Azione del lavoratore per la regolarizzazione della posizione assicurativa - Litisconsorzio necessario con l’ente previdenziale - Esclusione.",
+   "_fa": [
+    "civile"
+   ],
+   "firstSeen": "2026-12-02T14:43:59.167Z"
+  },
   {
    "id": "gu-26G00243",
    "source": "gu-sg",
