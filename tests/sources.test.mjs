@@ -134,6 +134,9 @@ test('classificazione', () => {
   assert.ok(classify('Sinistro stradale e risarcimento diretto').includes('infortunistica'));
   assert.ok(classify('Opposizione al decreto ingiuntivo e pignoramento presso terzi').includes('crediti'));
   assert.ok(!classify('Il veicolo della pubblica amministrazione').includes('infortunistica'));
+  assert.ok(classify('Accordo di mediazione che accerta l\'usucapione di un immobile').includes('immobili'));
+  assert.ok(classify('Condominio - Ripartizione delle spese per le parti comuni').includes('immobili'));
+  assert.ok(!classify('Pensione di vecchiaia e contributi previdenziali').includes('immobili'));
   assert.ok(classify('Rinuncia all\'eredità e debiti ereditari').includes('successioni'));
   assert.ok(!classify('Il funzionario è legato da vincolo di subordinazione').includes('successioni'));
 });

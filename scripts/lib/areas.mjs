@@ -103,6 +103,21 @@ export const AREAS = {
       '!espropriazione forzata', '!pignoramento presso terzi', '!vendita forzata', '!azione revocatoria',
     ],
   },
+  immobili: {
+    label: 'Proprietà, immobili e mediazione',
+    keywords: [
+      '!usucapione', '!usucapit', '!diritti reali', '!diritto reale', '!diritto di proprieta', '!azione di rivendicazione',
+      '!rivendicazione della proprieta', '!regolamento di confini', '!servitu', '!usufrutto', '!enfiteusi', '!diritto di superficie',
+      '!comunione', '!divisione giudiziale', '!scioglimento della comunione', '!distanze legali', '!distanze tra costruzioni',
+      '!azione di reintegrazione', '!azione di manutenzione', '!azioni possessorie', '!spoglio', '=possesso', '=possessore',
+      '!condominio', '!condomin', '!amministratore di condominio', '!parti comuni', '!regolamento condominiale',
+      '!locazione', '!locazioni', '!conduttore', '!locatore', '!sfratto', '!convalida di sfratto', '!canone di locazione',
+      '!comodato', '!compravendita immobiliare', '!contratto preliminare', '!vizi dell\'immobile', '!registri immobiliari',
+      '!trascrizione', '!immobile', '!immobili', '!multiproprieta', '!mediazione civile', '!mediazione obbligatoria',
+      '!procedimento di mediazione', '!organismo di mediazione', '!organismi di mediazione', '!mediatori civili',
+      '!accordo di conciliazione', '!negoziazione assistita', '!decreto legislativo 4 marzo 2010, n. 28', '!d.lgs. n. 28/2010',
+    ],
+  },
   patrocinio: {
     label: 'Patrocinio a spese dello Stato',
     keywords: [

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T14:43:59.167Z",
+ "updatedAt": "2026-12-02T14:45:59.830Z",
  "items": [
   {
    "id": "cass-SZP54044",
@@ -417,6 +417,7 @@
    "date": "2026-11-25",
    "areas": [
     "civile",
+    "immobili",
     "tributario"
    ],
    "weight": 2,
@@ -530,6 +531,7 @@
    "date": "2026-11-24",
    "areas": [
     "civile",
+    "immobili",
     "tributario"
    ],
    "weight": 2,
@@ -1844,6 +1846,7 @@
    "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/11/26A05859/SG",
    "date": "2026-11-11",
    "areas": [
+    "immobili",
     "tributario"
    ],
    "weight": 1,

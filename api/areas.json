@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T14:43:59.167Z",
+ "updatedAt": "2026-12-02T14:45:59.830Z",
  "areas": [
   {
    "id": "penale",
@@ -42,6 +42,12 @@
    "label": "Recupero crediti ed esecuzioni",
    "count": 0,
    "url": "api/crediti.json"
+  },
+  {
+   "id": "immobili",
+   "label": "Proprietà, immobili e mediazione",
+   "count": 3,
+   "url": "api/immobili.json"
   },
   {
    "id": "patrocinio",
