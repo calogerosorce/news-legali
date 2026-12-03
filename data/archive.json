@@ -1,6 +1,60 @@
 {
- "updatedAt": "2026-12-02T20:16:03.368Z",
+ "updatedAt": "2026-12-03T02:43:33.636Z",
  "items": [
+  {
+   "id": "gu-26G00236",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Disposizioni per l'istituzione di spazi adibiti all'allattamento e alla cura dei neonati presso istituti e luoghi della cultura.",
+   "subtitle": "Legge 18 novembre 2026, n. 222 — G.U. Serie Generale n. 281 del 02-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26G00236/SG",
+   "date": "2026-12-02",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 18 novembre 2026, n. 222 Disposizioni per l'istituzione di spazi adibiti all'allattamento e alla cura dei neonati presso istituti e luoghi della cultura.",
+   "_fa": [],
+   "firstSeen": "2026-12-03T02:43:33.636Z"
+  },
+  {
+   "id": "gu-T-260207",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Processo penale - Incompatibilità del giudice - Giudice dell'udienza di comparizione predibattimentale che abbia rigettato per ragioni di merito la richiesta di applicazione di pena concordata (art. 444 cod. proc. pen.) - Incompatibilità a…",
+   "subtitle": "Sentenza n. 207 19 ottobre - 27 novembre 2026 — G.U. 1ª Serie Speciale n. 48 del 02-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-02&atto.codiceRedazionale=T-260207",
+   "date": "2026-12-02",
+   "areas": [
+    "penale"
+   ],
+   "weight": 3,
+   "_ct": "n. 207 SENTENZA 19 ottobre - 27 novembre 2026 Processo penale - Incompatibilità del giudice - Giudice dell'udienza di comparizione predibattimentale che abbia rigettato per ragioni di merito la richiesta di applicazione di pena concordata (art. 444 cod. proc. pen.) - Incompatibilità a partecipare al giudizio abbreviato - Omessa previsione - Denunciata irragionevole, disparità di trattamento e violazione dei principi, anche sovranazionali,…",
+   "_fa": [],
+   "firstSeen": "2026-12-03T02:43:33.636Z"
+  },
+  {
+   "id": "gu-T-260208",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Ordinamento giudiziario - Giudice onorario - Procedure valutative di conferma, introdotte dalla legge n. 234 del 2021 - Previsione che il loro superamento comporta rinuncia a ogni ulteriore pretesa di qualsivoglia natura conseguente al…",
+   "subtitle": "Sentenza n. 208 21 ottobre - 1 dicembre 2026 — G.U. 1ª Serie Speciale n. 48 del 02-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-02&atto.codiceRedazionale=T-260208",
+   "date": "2026-12-02",
+   "areas": [
+    "professione"
+   ],
+   "weight": 3,
+   "_ct": "n. 208 SENTENZA 21 ottobre - 1 dicembre 2026 Ordinamento giudiziario - Giudice onorario - Procedure valutative di conferma, introdotte dalla legge n. 234 del 2021 - Previsione che il loro superamento comporta rinuncia a ogni ulteriore pretesa di qualsivoglia natura conseguente al rapporto onorario pregresso - Denunciata violazione del diritto di difesa, del principio del giusto processo e del diritto, europeo e convenzionale, alla effettività d…",
+   "_fa": [],
+   "firstSeen": "2026-12-03T02:43:33.636Z"
+  },
   {
    "id": "cass-SZP54044",
    "source": "cass-pen",
@@ -42,6 +96,24 @@
     "civile"
    ],
    "firstSeen": "2026-12-02T14:43:59.167Z"
+  },
+  {
+   "id": "gu-26A06279",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto ministeriale",
+   "title": "Adeguamento del contributo individuale dovuto dagli iscritti al Fondo di previdenza del clero e dei ministri di culto delle confessioni religiose diverse dalla cattolica, relativo all'anno 2025.",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - decreto 11 novembre 2026 — G.U. Serie Generale n. 281 del 02-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26A06279/SG",
+   "date": "2026-12-02",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI DECRETO 11 novembre 2026 Adeguamento del contributo individuale dovuto dagli iscritti al Fondo di previdenza del clero e dei ministri di culto delle confessioni religiose diverse dalla cattolica, relativo all'anno 2025.",
+   "_fa": [],
+   "firstSeen": "2026-12-03T02:43:33.636Z"
   },
   {
    "id": "gu-26G00243",

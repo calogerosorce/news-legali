@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-02T20:16:03.368Z",
+ "updatedAt": "2026-12-03T02:43:33.636Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 30,
+   "count": 31,
    "url": "api/penale.json"
   },
   {
@@ -64,7 +64,7 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 23,
+   "count": 24,
    "url": "api/lavoro.json"
   },
   {
@@ -88,7 +88,7 @@
   {
    "id": "professione",
    "label": "Professione forense e giustizia",
-   "count": 6,
+   "count": 7,
    "url": "api/professione.json"
   },
   {
@@ -100,7 +100,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 24,
+   "count": 25,
    "url": "api/generale.json"
   }
  ]
