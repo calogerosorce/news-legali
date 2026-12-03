@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-03T19:02:40.655Z",
+ "updatedAt": "2026-12-03T19:02:55.657Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 31,
+   "count": 32,
    "url": "api/penale.json"
   },
   {
@@ -16,7 +16,7 @@
   {
    "id": "bancario",
    "label": "Bancario e finanziario",
-   "count": 5,
+   "count": 6,
    "url": "api/bancario.json"
   },
   {
@@ -64,19 +64,19 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 24,
+   "count": 25,
    "url": "api/lavoro.json"
   },
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 39,
+   "count": 42,
    "url": "api/tributario.json"
   },
   {
    "id": "amministrativo",
    "label": "Amministrativo",
-   "count": 7,
+   "count": 8,
    "url": "api/amministrativo.json"
   },
   {

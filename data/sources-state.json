@@ -2,11 +2,11 @@
  "gu-sg": {
   "label": "Gazzetta Ufficiale",
   "url": "https://www.gazzettaufficiale.it/30giorni/serie_generale",
-  "lastOk": "2026-12-03T02:43:33.636Z",
-  "lastCount": 3,
+  "lastOk": "2026-12-03T19:02:55.657Z",
+  "lastCount": 4,
   "lastAdded": 2,
   "lastError": null,
-  "lastAttempt": "2026-12-03T02:43:33.636Z",
+  "lastAttempt": "2026-12-03T19:02:55.657Z",
   "memo": {
    "issues": [
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-10-28&numeroGazzetta=251&elenco30giorni=true",
@@ -39,18 +39,19 @@
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-11-28&numeroGazzetta=278&elenco30giorni=true",
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-11-30&numeroGazzetta=279&elenco30giorni=true",
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-01&numeroGazzetta=280&elenco30giorni=true",
-    "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-02&numeroGazzetta=281&elenco30giorni=true"
+    "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-02&numeroGazzetta=281&elenco30giorni=true",
+    "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-03&numeroGazzetta=282&elenco30giorni=true"
    ]
   }
  },
  "gu-s1": {
   "label": "Corte costituzionale (G.U. 1ª S.S.)",
   "url": "https://www.gazzettaufficiale.it/30giorni/corte_costituzionale",
-  "lastOk": "2026-12-03T02:43:33.636Z",
+  "lastOk": "2026-12-03T19:02:55.657Z",
   "lastCount": 2,
-  "lastAdded": 2,
+  "lastAdded": 0,
   "lastError": null,
-  "lastAttempt": "2026-12-03T02:43:33.636Z",
+  "lastAttempt": "2026-12-03T19:02:55.657Z",
   "memo": {
    "issues": [
     "/gazzetta/corte_costituzionale/caricaDettaglio?dataPubblicazioneGazzetta=2026-10-28&numeroGazzetta=43&elenco30giorni=true",
@@ -65,51 +66,51 @@
  "cass-pen": {
   "label": "Cassazione penale",
   "url": "https://www.cortedicassazione.it/it/giurisprudenza_penale.page",
-  "lastOk": "2026-12-03T02:43:33.636Z",
+  "lastOk": "2026-12-03T19:02:55.657Z",
   "lastCount": 12,
-  "lastAdded": 0,
+  "lastAdded": 1,
   "lastError": null,
-  "lastAttempt": "2026-12-03T02:43:33.636Z",
+  "lastAttempt": "2026-12-03T19:02:55.657Z",
   "memo": {}
  },
  "cass-civ": {
   "label": "Cassazione civile",
   "url": "https://www.cortedicassazione.it/it/giurisprudenza_civile.page",
-  "lastOk": "2026-12-03T02:43:33.636Z",
+  "lastOk": "2026-12-03T19:02:55.657Z",
   "lastCount": 15,
   "lastAdded": 0,
   "lastError": null,
-  "lastAttempt": "2026-12-03T02:43:33.636Z",
+  "lastAttempt": "2026-12-03T19:02:55.657Z",
   "memo": {}
  },
  "curia": {
   "label": "Corte di giustizia UE",
   "url": "https://curia.europa.eu/site/rss.jsp?lang=it&secondLang=en",
-  "lastOk": "2026-12-03T02:43:33.636Z",
+  "lastOk": "2026-12-03T19:02:55.657Z",
   "lastCount": 7,
   "lastAdded": 0,
   "lastError": null,
-  "lastAttempt": "2026-12-03T02:43:33.636Z",
+  "lastAttempt": "2026-12-03T19:02:55.657Z",
   "memo": {}
  },
  "ade": {
   "label": "Agenzia delle Entrate",
   "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=0753fcb1-1a42-4f8c-f40d-02793c6aefb4",
-  "lastOk": "2026-12-03T02:43:33.636Z",
+  "lastOk": "2026-12-03T19:02:55.657Z",
   "lastCount": 20,
-  "lastAdded": 0,
+  "lastAdded": 3,
   "lastError": null,
-  "lastAttempt": "2026-12-03T02:43:33.636Z",
+  "lastAttempt": "2026-12-03T19:02:55.657Z",
   "memo": {}
  },
  "abf": {
   "label": "Arbitro Bancario Finanziario",
   "url": "https://www.arbitrobancariofinanziario.it/footer/rss/index.html",
-  "lastOk": "2026-12-03T02:43:33.636Z",
+  "lastOk": "2026-12-03T19:02:55.657Z",
   "lastCount": 4,
-  "lastAdded": 0,
+  "lastAdded": 1,
   "lastError": null,
-  "lastAttempt": "2026-12-03T02:43:33.636Z",
+  "lastAttempt": "2026-12-03T19:02:55.657Z",
   "memo": {
    "cache": {
     "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-20112026": [
@@ -195,13 +196,35 @@
        "bancario"
       ]
      }
+    ],
+    "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-3122026": [
+     {
+      "id": "abf-gruppo-2026120320261203",
+      "source": "abf",
+      "sourceLabel": "Arbitro Bancario Finanziario",
+      "kind": "Decisioni ABF",
+      "title": "L'Arbitro Bancario Finanziario ha pubblicato un nuovo gruppo di decisioni",
+      "subtitle": "Decisioni su controversie tra clienti e banche o intermediari finanziari, consultabili sul sito dell'ABF.",
+      "summary": "",
+      "url": "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-3122026",
+      "date": "2026-12-03",
+      "areas": [
+       "bancario"
+      ],
+      "weight": 1,
+      "_ct": "arbitro bancario finanziario",
+      "_fa": [
+       "bancario"
+      ]
+     }
     ]
    },
    "news": [
     "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-20112026",
     "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-27102026",
     "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-22102026",
-    "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-30092026"
+    "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-30092026",
+    "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-3122026"
    ]
   }
  }
