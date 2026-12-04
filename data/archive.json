@@ -1,6 +1,96 @@
 {
- "updatedAt": "2026-12-04T18:27:10.296Z",
+ "updatedAt": "2026-12-04T22:37:53.666Z",
  "items": [
+  {
+   "id": "gu-26G00240",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto del presidente della repubblica",
+   "title": "Recepimento dell'accordo sindacale relativo al triennio 2025-2027 per il personale delle Forze armate.",
+   "subtitle": "Decreto del presidente della repubblica 13 ottobre 2026, n. 225 — G.U. Serie Generale n. 283 del 04-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00240/SG",
+   "date": "2026-12-04",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 225 Recepimento dell'accordo sindacale relativo al triennio 2025-2027 per il personale delle Forze armate.",
+   "_fa": [],
+   "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
+  {
+   "id": "gu-26G00241",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto del presidente della repubblica",
+   "title": "Recepimento degli accordi sindacali relativi al triennio 2025-2027 per il personale delle forze di polizia ad ordinamento civile e militare.",
+   "subtitle": "Decreto del presidente della repubblica 13 ottobre 2026, n. 226 — G.U. Serie Generale n. 283 del 04-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00241/SG",
+   "date": "2026-12-04",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 226 Recepimento degli accordi sindacali relativi al triennio 2025-2027 per il personale delle forze di polizia ad ordinamento civile e militare.",
+   "_fa": [],
+   "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
+  {
+   "id": "gu-26A06318",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto ministeriale",
+   "title": "Cofinanziamento nazionale pubblico a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, del progetto European Union Crime Prevention Network (EUCPN) ed European Network on the Administrative…",
+   "subtitle": "Ministero dell'economia e delle finanze - decreto 30 ottobre 2026 — G.U. Serie Generale n. 283 del 04-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06318/SG",
+   "date": "2026-12-04",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DELL'ECONOMIA E DELLE FINANZE DECRETO 30 ottobre 2026 Cofinanziamento nazionale pubblico a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, del progetto European Union Crime Prevention Network (EUCPN) ed European Network on the Administrative Approach (ENAA) di cui al regolamento (UE) 2021/1149 del 7 luglio 2021, che istituisce il Fondo sicurezza interna (ISF) 2021-2027. (Decreto n. 18/2026).",
+   "_fa": [],
+   "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
+  {
+   "id": "gu-26A06316",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto ministeriale",
+   "title": "Esclusione dell'Ufficio del giudice di pace di Centuripe (circondario di Enna) dall'elenco delle sedi mantenute individuate dal decreto 10 novembre 2014 e successive variazioni.",
+   "subtitle": "Ministero della giustizia - decreto 20 ottobre 2026 — G.U. Serie Generale n. 283 del 04-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06316/SG",
+   "date": "2026-12-04",
+   "areas": [
+    "professione"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DELLA GIUSTIZIA DECRETO 20 ottobre 2026 Esclusione dell'Ufficio del giudice di pace di Centuripe (circondario di Enna) dall'elenco delle sedi mantenute individuate dal decreto 10 novembre 2014 e successive variazioni.",
+   "_fa": [],
+   "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
+  {
+   "id": "gu-26A06335",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Verifica, per l'anno 2025, del rispetto della data di trasmissione dei dati di consuntivo o preconsuntivo relativi all'esercizio 2025 alla Banca dati delle amministrazioni pubbliche (BDAP) e irrogazione delle relative…",
+   "subtitle": "Ministero dell'economia e delle finanze - comunicato — G.U. Serie Generale n. 283 del 04-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06335/SG",
+   "date": "2026-12-04",
+   "areas": [
+    "bancario"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DELL'ECONOMIA E DELLE FINANZE COMUNICATO Verifica, per l'anno 2025, del rispetto della data di trasmissione dei dati di consuntivo o preconsuntivo relativi all'esercizio 2025 alla Banca dati delle amministrazioni pubbliche (BDAP) e irrogazione delle relative sanzioni.",
+   "_fa": [],
+   "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
   {
    "id": "cass-SZP54067",
    "source": "cass-pen",
