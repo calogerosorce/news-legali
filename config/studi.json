@@ -1,5 +1,6 @@
 {
   "_istruzioni": "Un profilo per ogni studio cliente. 'aree' = materie seguite (penale, civile, famiglia, lavoro, tributario, amministrativo, immigrazione, professione, ue, generale). Modificando qui le aree, il sito del cliente si aggiorna da solo senza toccare il suo HTML. 'escludi' (facoltativo) = aree da non mostrare, salvo che la notizia riguardi anche la prima area.",
+  "elena-mugnai": { "nome": "Studio Legale Avv. Elena Mugnai (Firenze, San Giovanni Valdarno)", "aree": ["civile", "lavoro", "famiglia", "immobili", "penale", "immigrazione"], "escludi": ["tributario", "bancario", "ue"] },
   "federico-tozzi": { "nome": "Studio Legale Avv. Federico Tozzi (Firenze)", "aree": ["penale", "crediti", "infortunistica", "famiglia"], "escludi": ["lavoro", "tributario", "amministrativo", "ue", "bancario", "successioni"] },
   "flavio-rosolino": { "nome": "Studio Legale Avv. Flavio Rosolino (Cinisi, Palermo)", "aree": ["penale", "crediti", "immobili", "civile"], "escludi": ["lavoro", "tributario", "famiglia", "amministrativo", "ue", "bancario", "successioni"] },
   "morena-piscitelli": { "nome": "Studio Legale Avv. Morena Piscitelli (Terrasini)", "aree": ["famiglia", "penale", "patrocinio"], "escludi": ["lavoro"] },
