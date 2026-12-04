@@ -137,6 +137,8 @@ test('classificazione', () => {
   assert.ok(classify('Accordo di mediazione che accerta l\'usucapione di un immobile').includes('immobili'));
   assert.ok(classify('Condominio - Ripartizione delle spese per le parti comuni').includes('immobili'));
   assert.ok(!classify('Pensione di vecchiaia e contributi previdenziali').includes('immobili'));
+  assert.ok(classify('Liquidazione controllata del sovraindebitato - Esdebitazione').includes('crisi'));
+  assert.ok(classify('Esecuzione immobiliare - Professionista delegato alla vendita - Decreto di trasferimento').includes('crediti'));
   assert.ok(classify('Rinuncia all\'eredità e debiti ereditari').includes('successioni'));
   assert.ok(!classify('Il funzionario è legato da vincolo di subordinazione').includes('successioni'));
 });

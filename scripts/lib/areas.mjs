@@ -101,6 +101,22 @@ export const AREAS = {
       '!titolo esecutivo', '!opposizione all\'esecuzione', '!opposizione agli atti esecutivi',
       '!ritardi di pagamento', '!ritardo nei pagamenti', '!transazioni commerciali', '!insinuazione al passivo',
       '!espropriazione forzata', '!pignoramento presso terzi', '!vendita forzata', '!azione revocatoria',
+      '!esecuzione immobiliare', '!esecuzioni immobiliari', '!espropriazione immobiliare', '!processo esecutivo',
+      '!procedura esecutiva', '!procedure esecutive', '!vendita delegata', '!delegato alla vendita', '!professionista delegato',
+      '!custode giudiziario', '!custodia giudiziaria', '!asta giudiziaria', '!aste giudiziarie', '!decreto di trasferimento',
+      '!aggiudicatario', '!aggiudicazione', '!art. 591-bis', '!creditore procedente', '!intervento dei creditori',
+      '!ipoteca', '!ipotecaria', '!ipotecario', '!procedere all\'esecuzione', '!espropriazione presso terzi',
+    ],
+  },
+  crisi: {
+    label: 'Crisi d\'impresa e sovraindebitamento',
+    keywords: [
+      '!sovraindebitamento', '!sovraindebitato', '!codice della crisi', '!crisi d\'impresa', '!crisi di impresa', '!crisi e dell\'insolvenza',
+      '!decreto legislativo 12 gennaio 2019, n. 14', '!d.lgs. n. 14/2019', '!d.lgs. 14/2019', '!composizione negoziata',
+      '!liquidazione controllata', '!liquidazione giudiziale', '!esdebitazione', '!concordato minore', '!concordato preventivo',
+      '!ristrutturazione dei debiti', '!piano di ristrutturazione', '!accordi di ristrutturazione', '!organismo di composizione della crisi',
+      '!organismi di composizione della crisi', '!gestore della crisi', '!procedura concorsuale', '!procedure concorsuali',
+      '!fallimento', '!fallimentare', '!curatore fallimentare', '!curatore', '!stato passivo', '!insolvenza',
     ],
   },
   immobili: {

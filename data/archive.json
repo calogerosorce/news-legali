@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:52:59.351Z",
+ "updatedAt": "2026-12-04T18:06:02.276Z",
  "items": [
   {
    "id": "cass-SZP54067",
@@ -613,6 +613,7 @@
    "date": "2026-11-25",
    "areas": [
     "civile",
+    "crediti",
     "immobili",
     "tributario"
    ],
@@ -2717,6 +2718,7 @@
    "date": "2026-10-22",
    "areas": [
     "civile",
+    "crisi",
     "tributario",
     "ue"
    ],

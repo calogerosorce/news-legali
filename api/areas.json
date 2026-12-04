@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T17:52:59.351Z",
+ "updatedAt": "2026-12-04T18:06:02.276Z",
  "areas": [
   {
    "id": "penale",
@@ -40,8 +40,14 @@
   {
    "id": "crediti",
    "label": "Recupero crediti ed esecuzioni",
-   "count": 0,
+   "count": 1,
    "url": "api/crediti.json"
+  },
+  {
+   "id": "crisi",
+   "label": "Crisi d'impresa e sovraindebitamento",
+   "count": 1,
+   "url": "api/crisi.json"
   },
   {
    "id": "immobili",

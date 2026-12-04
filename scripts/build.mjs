@@ -150,10 +150,12 @@ async function main() {
     if (!aree.length) { log(`⚠ studio ${slug}: nessuna area valida`); continue; }
     // "escludi": scarta le notizie di aree non pertinenti (es. lavoro per chi fa successioni),
     // salvo che riguardino anche la materia principale dello studio (la prima della lista).
+    // "salva" (facoltativo): altre materie che, come la principale, tengono la notizia anche se tocca un'area esclusa.
     const escludi = (cfg.escludi || []).filter((a) => areaIds.includes(a));
+    const salva = [aree[0], ...(cfg.salva || []).filter((a) => aree.includes(a))];
     const list = items
       .filter((i) => i.areas?.some((a) => aree.includes(a)))
-      .filter((i) => !escludi.length || i.areas.includes(aree[0]) || !i.areas.some((a) => escludi.includes(a)))
+      .filter((i) => !escludi.length || i.areas.some((a) => salva.includes(a)) || !i.areas.some((a) => escludi.includes(a)))
       // la materia principale dello studio viene mostrata per prima (se recente, ultimi 45 giorni)
       .sort((a, b) => {
         const recent = daysAgo(45);
