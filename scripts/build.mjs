@@ -215,6 +215,7 @@ async function main() {
   await writeFile(LINKS, JSON.stringify(links, null, 1));
   // via le pagine vecchie (studi rimossi, vecchi indirizzi con il nome, eventuale indice)
   const keep = new Set(Object.entries(links).filter(([s]) => !s.startsWith('esempio-')).map(([, t]) => `${t}.html`));
+  keep.add('index.html'); // reindirizza al portfolio
   for (const f of await readdir(PROPOSTE)) if (!keep.has(f)) await unlink(path.join(PROPOSTE, f));
 
   const areasIndex = areaIds.map((a) => ({
