@@ -2,14 +2,15 @@
 // Hub News Legali — raccoglie notizie da fonti ufficiali e pubblica JSON statici.
 // Uso: node scripts/build.mjs [--offline]   (--offline = rigenera i JSON dall'archivio senza scaricare)
 
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir, unlink } from 'node:fs/promises';
+import { randomBytes } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SOURCES, isGuNoise } from './lib/sources.mjs';
 import { AREAS, AREA_IDS, classify } from './lib/areas.mjs';
 import { enrichWithAI } from './lib/ai.mjs';
-import { codice, parseApprovate, paginaProposte, indiceProposte } from './lib/proposte.mjs';
+import { codice, parseApprovate, paginaProposte } from './lib/proposte.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ARCHIVE = path.join(ROOT, 'data', 'archive.json');
@@ -17,6 +18,7 @@ const STATUS_IN = path.join(ROOT, 'data', 'sources-state.json');
 const API = path.join(ROOT, 'api');
 const APPROVED_STORE = path.join(ROOT, 'data', 'approvate.json');
 const PROPOSTE = path.join(ROOT, 'proposte');
+const LINKS = path.join(ROOT, 'data', 'link-proposte.json'); // slug -> codice segreto della pagina proposte
 
 const KEEP_DAYS = 150;       // quanto restano in archivio le notizie
 const MAX_ARCHIVE = 2500;
@@ -154,7 +156,10 @@ async function main() {
   const approvateCfg = parseApprovate(approvateTxt, Object.keys(studi));
   const store = await readJson(APPROVED_STORE, {});
   const byCode = new Map(items.map((i) => [codice(i.id), i]));
-  const indexRows = [];
+  // ogni studio ha una pagina proposte con indirizzo segreto (niente nomi nell'URL, nessun elenco pubblico)
+  const links = await readJson(LINKS, {});
+  const B32 = 'abcdefghijkmnpqrstuvwxyz23456789';
+  const token = (slug) => (links[slug] ||= [...randomBytes(16)].map((b) => B32[b % 32]).join(''));
   for (const [slug, cfg] of Object.entries(studi)) {
     if (slug.startsWith('_') || !/^[a-z0-9-]+$/.test(slug)) continue;
     const aree = (cfg.aree || []).filter((a) => areaIds.includes(a));
@@ -188,7 +193,7 @@ async function main() {
     const aree_ = aree.map((a) => ({ id: a, label: AREAS[a]?.label || 'Novità normative' }));
     // con almeno un'approvazione il sito mostra solo le notizie approvate
     await writeFile(path.join(API, 'studi', `${slug}.json`), JSON.stringify({
-      ...meta({ studio: slug, nome: cfg.nome || slug, modo: approved.length ? 'approvate' : 'automatico' }),
+      ...meta({ studio: slug, modo: approved.length ? 'approvate' : 'automatico' }),
       ...(approved.length ? { disclaimer: 'Notizie selezionate dallo studio da fonti istituzionali. Fa fede il testo pubblicato dalla fonte ufficiale.' } : {}),
       aree: aree_,
       items: (approved.length ? approved : list).slice(0, PER_STUDIO).map(pub),
@@ -200,12 +205,17 @@ async function main() {
       .sort((a, b) => (b.areas.includes(aree[0]) - a.areas.includes(aree[0])) || ((b.weight || 0) - (a.weight || 0)) || sortItems(a, b))
       .slice(0, 8).map((i) => ({ ...readable(i), code: codice(i.id) }));
     const settimana = `settimana del ${new Date(now).toLocaleDateString('it-IT', { timeZone: 'Europe/Rome', day: 'numeric', month: 'long', year: 'numeric' })}`;
-    await writeFile(path.join(PROPOSTE, `${slug}.html`), paginaProposte({ slug, nome: cfg.nome || slug, aree: aree_, candidati, approvate: approved.length, settimana, now }));
-    if (!slug.startsWith('esempio-')) indexRows.push({ slug, nome: cfg.nome || slug, candidati: candidati.length, approvate: approved.length, modo: approved.length ? 'solo approvate' : 'automatico (in attesa)' });
+    if (!slug.startsWith('esempio-')) {
+      await writeFile(path.join(PROPOSTE, `${token(slug)}.html`), paginaProposte({ slug, nome: cfg.nome || slug, aree: aree_, candidati, approvate: approved.length, settimana, now }));
+    }
   }
   for (const s of Object.keys(store)) if (!studi[s]) delete store[s];
   await writeFile(APPROVED_STORE, JSON.stringify(store, null, 1));
-  await writeFile(path.join(PROPOSTE, 'index.html'), indiceProposte(indexRows.sort((a, b) => a.nome.localeCompare(b.nome)), now));
+  for (const s of Object.keys(links)) if (!studi[s]) delete links[s];
+  await writeFile(LINKS, JSON.stringify(links, null, 1));
+  // via le pagine vecchie (studi rimossi, vecchi indirizzi con il nome, eventuale indice)
+  const keep = new Set(Object.entries(links).filter(([s]) => !s.startsWith('esempio-')).map(([, t]) => `${t}.html`));
+  for (const f of await readdir(PROPOSTE)) if (!keep.has(f)) await unlink(path.join(PROPOSTE, f));
 
   const areasIndex = areaIds.map((a) => ({
     id: a, label: AREAS[a]?.label || 'Generale',
