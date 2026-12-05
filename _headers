@@ -1,0 +1,8 @@
+/api/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=600
+/proposte/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
+/*
+  X-Robots-Tag: noindex
