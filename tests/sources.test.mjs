@@ -142,3 +142,12 @@ test('classificazione', () => {
   assert.ok(classify('Rinuncia all\'eredità e debiti ereditari').includes('successioni'));
   assert.ok(!classify('Il funzionario è legato da vincolo di subordinazione').includes('successioni'));
 });
+
+import { codice, parseApprovate } from '../scripts/lib/proposte.mjs';
+test('approvazioni: codici stabili e lettura del file', () => {
+  const c = codice('gu-26G00240');
+  assert.match(c, /^[A-HJ-NP-Z2-9]{6}$/);
+  assert.equal(codice('gu-26G00240'), c);
+  const r = parseApprovate(`# commento\nApprovo per il sito (studio-macri): ${c}, K4P9QZ\nstudio-macri: ${c}\nesempio: ABCDEF`, ['studio-macri', 'elena-mugnai']);
+  assert.deepEqual(r, { 'studio-macri': [c, 'K4P9QZ'] });
+});

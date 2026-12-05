@@ -9,11 +9,14 @@ import { fileURLToPath } from 'node:url';
 import { SOURCES, isGuNoise } from './lib/sources.mjs';
 import { AREAS, AREA_IDS, classify } from './lib/areas.mjs';
 import { enrichWithAI } from './lib/ai.mjs';
+import { codice, parseApprovate, paginaProposte, indiceProposte } from './lib/proposte.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ARCHIVE = path.join(ROOT, 'data', 'archive.json');
 const STATUS_IN = path.join(ROOT, 'data', 'sources-state.json');
 const API = path.join(ROOT, 'api');
+const APPROVED_STORE = path.join(ROOT, 'data', 'approvate.json');
+const PROPOSTE = path.join(ROOT, 'proposte');
 
 const KEEP_DAYS = 150;       // quanto restano in archivio le notizie
 const MAX_ARCHIVE = 2500;
@@ -144,6 +147,14 @@ async function main() {
   // Profili degli studi clienti: un file per studio con le sue materie (config/studi.json)
   const studi = await readJson(path.join(ROOT, 'config', 'studi.json'), {});
   await mkdir(path.join(API, 'studi'), { recursive: true });
+  await mkdir(PROPOSTE, { recursive: true });
+  // notizie approvate dagli studi (config/approvate.txt) e copie salvate, così restano anche oltre i 150 giorni
+  let approvateTxt = '';
+  try { approvateTxt = await readFile(path.join(ROOT, 'config', 'approvate.txt'), 'utf8'); } catch {}
+  const approvateCfg = parseApprovate(approvateTxt, Object.keys(studi));
+  const store = await readJson(APPROVED_STORE, {});
+  const byCode = new Map(items.map((i) => [codice(i.id), i]));
+  const indexRows = [];
   for (const [slug, cfg] of Object.entries(studi)) {
     if (slug.startsWith('_') || !/^[a-z0-9-]+$/.test(slug)) continue;
     const aree = (cfg.aree || []).filter((a) => areaIds.includes(a));
@@ -163,13 +174,38 @@ async function main() {
         const pb = b.areas.includes(aree[0]) && b.date >= recent ? 1 : 0;
         return pb - pa || sortItems(a, b);
       })
-      .slice(0, PER_STUDIO).map(pub);
+      ;
+    // approvate: codici da config/approvate.txt (e, facoltativo, "approvate" in studi.json)
+    const codes = [...new Set([...(approvateCfg[slug] || []), ...(cfg.approvate || []).map((c) => String(c).trim().toUpperCase())])];
+    const st = (store[slug] ||= {});
+    for (const c of codes) {
+      const it = byCode.get(c);
+      if (it) st[c] = { ...it, approvedAt: st[c]?.approvedAt || now };
+      else if (!st[c]) log(`⚠ studio ${slug}: codice ${c} non trovato nell'archivio`);
+    }
+    for (const c of Object.keys(st)) if (!codes.includes(c)) delete st[c]; // approvazione ritirata
+    const approved = Object.values(st).sort(sortItems);
+    const aree_ = aree.map((a) => ({ id: a, label: AREAS[a]?.label || 'Novità normative' }));
+    // con almeno un'approvazione il sito mostra solo le notizie approvate
     await writeFile(path.join(API, 'studi', `${slug}.json`), JSON.stringify({
-      ...meta({ studio: slug, nome: cfg.nome || slug }),
-      aree: aree.map((a) => ({ id: a, label: AREAS[a]?.label || 'Novità normative' })),
-      items: list,
+      ...meta({ studio: slug, nome: cfg.nome || slug, modo: approved.length ? 'approvate' : 'automatico' }),
+      ...(approved.length ? { disclaimer: 'Notizie selezionate dallo studio da fonti istituzionali. Fa fede il testo pubblicato dalla fonte ufficiale.' } : {}),
+      aree: aree_,
+      items: (approved.length ? approved : list).slice(0, PER_STUDIO).map(pub),
     }));
+    // proposte della settimana: le migliori degli ultimi 7 giorni non ancora approvate (si allarga se sono poche)
+    const fresh = (days) => list.filter((i) => !st[codice(i.id)] && ((i.date || '') >= daysAgo(days) || (i.firstSeen || '').slice(0, 10) >= daysAgo(days)));
+    let pool = fresh(7); if (pool.length < 5) pool = fresh(21);
+    const candidati = pool
+      .sort((a, b) => (b.areas.includes(aree[0]) - a.areas.includes(aree[0])) || ((b.weight || 0) - (a.weight || 0)) || sortItems(a, b))
+      .slice(0, 8).map((i) => ({ ...readable(i), code: codice(i.id) }));
+    const settimana = `settimana del ${new Date(now).toLocaleDateString('it-IT', { timeZone: 'Europe/Rome', day: 'numeric', month: 'long', year: 'numeric' })}`;
+    await writeFile(path.join(PROPOSTE, `${slug}.html`), paginaProposte({ slug, nome: cfg.nome || slug, aree: aree_, candidati, approvate: approved.length, settimana, now }));
+    if (!slug.startsWith('esempio-')) indexRows.push({ slug, nome: cfg.nome || slug, candidati: candidati.length, approvate: approved.length, modo: approved.length ? 'solo approvate' : 'automatico (in attesa)' });
   }
+  for (const s of Object.keys(store)) if (!studi[s]) delete store[s];
+  await writeFile(APPROVED_STORE, JSON.stringify(store, null, 1));
+  await writeFile(path.join(PROPOSTE, 'index.html'), indiceProposte(indexRows.sort((a, b) => a.nome.localeCompare(b.nome)), now));
 
   const areasIndex = areaIds.map((a) => ({
     id: a, label: AREAS[a]?.label || 'Generale',

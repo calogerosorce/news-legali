@@ -1,0 +1,7 @@
+# Notizie approvate dagli studi — una riga per scelta, nel formato:
+#   slug-dello-studio: CODICE, CODICE
+# Si può incollare così com'è il messaggio inviato dalla pagina delle proposte, ad esempio:
+#   Approvo per il sito (studio-macri): K4P9QZ, 7HD2MA
+# Uno studio con almeno un codice approvato mostra sul sito SOLO le notizie approvate.
+# Per ritirare una notizia basta cancellarne il codice.
+
