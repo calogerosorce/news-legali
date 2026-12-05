@@ -1,7 +1,7 @@
 // Utility comuni: fetch con timeout/retry, parsing XML/HTML leggero, date.
 
 const UA =
-  'Mozilla/5.0 (compatible; NewsLegaliBot/1.0; +https://calogerosorce.github.io/news-legali/)';
+  'Mozilla/5.0 (compatible; NewsLegaliBot/1.0; +https://news-legali.pages.dev/)';
 
 // Per i test: NEWS_FIXTURES=cartella -> legge i file locali invece di scaricare.
 const FIXTURE_MAP = {

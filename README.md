@@ -4,7 +4,7 @@ Raccoglie ogni 3 ore notizie da fonti istituzionali (Gazzetta Ufficiale, Corte c
 Corte di Cassazione civile e penale, Corte di giustizia UE, Agenzia delle Entrate), le classifica per area
 di pratica e le pubblica come JSON statici su GitHub Pages.
 
-- Endpoint: `https://calogerosorce.github.io/news-legali/api/<area>.json`
+- Endpoint: `https://news-legali.pages.dev/api/<area>.json`
   aree: penale, civile, famiglia, lavoro, tributario, amministrativo, immigrazione, professione, ue, generale, all
 - Stato fonti: `api/status.json` (pagina leggibile: `stato-….html`)
 - Profili studi: `config/studi.json` → `api/studi/<studio>.json` (nel widget: `data-studio="<studio>"`). Cambiando le aree qui, il sito del cliente si aggiorna da solo.
