@@ -151,3 +151,20 @@ test('approvazioni: codici stabili e lettura del file', () => {
   const r = parseApprovate(`# commento\nApprovo per il sito (studio-macri): ${c}, K4P9QZ\nstudio-macri: ${c}\nesempio: ABCDEF`, ['studio-macri', 'elena-mugnai']);
   assert.deepEqual(r, { 'studio-macri': [c, 'K4P9QZ'] });
 });
+
+import { giustiziaAmministrativa } from '../scripts/lib/sources.mjs';
+test('giustizia amministrativa: massime dell\'Ufficio massimario', async () => {
+  const items = await giustiziaAmministrativa.fetch({ memo: {} });
+  assert.equal(items.length, 5); // la newsletter senza provvedimento viene scartata
+  const cga = items.find((i) => i.kind.includes('CGARS'));
+  assert.ok(cga && cga.areas.includes('amministrativo'));
+  assert.equal(cga.date, '2026-12-04');
+  assert.match(cga.url, /^https:\/\/portali\.giustizia-amministrativa\.it\/.*&schema=cgagiur&/);
+  assert.equal(cga.weight, 3);
+  const ord = items.find((i) => i.subtitle.includes('Toscana'));
+  assert.equal(ord.kind, 'Ordinanza TAR');
+  assert.ok(!ord.title.startsWith('News UM'));
+  assert.ok(!items.some((i) => /Pres\./.test(i.subtitle)));
+  const ct = items.find((i) => i.subtitle.includes('Catania'));
+  assert.equal(ct.kind, 'Sentenza TAR Sicilia');
+});

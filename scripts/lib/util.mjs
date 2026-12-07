@@ -18,6 +18,7 @@ const FIXTURE_MAP = {
   'arbitrobancariofinanziario.it/footer/rss': 'abf-rss.xml',
   'nuove-decisioni-27102026': 'abf-news-coord.html',
   'nuove-decisioni-20112026': 'abf-news-gruppo.html',
+  'archivio-in-evidenza-ufficio-massimario': 'ga-massimario.html',
   'ricerca.html?modDate=2026-10-27': 'abf-dec-coord.html',
   'ricerca.html?modDate=2026-11-20': 'abf-dec-gruppo.html',
 };

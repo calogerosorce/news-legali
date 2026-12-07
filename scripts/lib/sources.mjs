@@ -513,4 +513,59 @@ export const abf = {
   },
 };
 
-export const SOURCES = [gazzettaSG, gazzettaS1, cassazionePenale, cassazioneCivile, curiaUE, agenziaEntrate, abf];
+
+// ---------------------------------------------------------------- Giustizia amministrativa (TAR, Consiglio di Stato, CGARS)
+// "In evidenza" dell'Ufficio massimario: le decisioni scelte dall'Ufficio, con il principio in una riga.
+
+const MESI_EN = { Jan: '01', Feb: '02', Mar: '03', Apr: '04', May: '05', Jun: '06', Jul: '07', Aug: '08', Sep: '09', Oct: '10', Nov: '11', Dec: '12' };
+function gaDate(s = '') {
+  const m = s.match(/[A-Z][a-z]{2} ([A-Z][a-z]{2}) (\d{2}) [\d:]+ \w+ (\d{4})/);
+  return m ? `${m[3]}-${MESI_EN[m[1]]}-${m[2]}` : '';
+}
+function gaCourt(est) {
+  if (/^Consiglio di giustizia amministrativa/i.test(est)) return { kind: 'CGARS', label: 'Consiglio di giustizia amministrativa per la Regione Siciliana' };
+  if (/adunanza plenaria/i.test(est)) return { kind: 'Cons. Stato Ad. plen.', label: 'Consiglio di Stato' };
+  if (/^Consiglio di Stato/i.test(est)) return { kind: 'Cons. Stato', label: 'Consiglio di Stato' };
+  if (/^T\.?\s?a\.?\s?r\.?/i.test(est)) return { kind: /Sicilia/i.test(est) ? 'TAR Sicilia' : 'TAR', label: 'Giustizia amministrativa' };
+  return { kind: 'Giustizia amm.', label: 'Giustizia amministrativa' };
+}
+
+export function parseGiustiziaAmministrativa(html) {
+  const out = [];
+  for (const part of html.split(/<h1 class="prova"/).slice(1)) {
+    const created = gaDate((part.match(/"createDate":\s*"([^"]+)"/) || [])[1] || '');
+    const h3 = part.match(/<h3[^>]*>\s*<a href="([^"]+\/-\/([\d-]+))"[^>]*>([\s\S]*?)<\/a>/);
+    const prov = part.match(/<a target="_blank" href="(https:\/\/portali\.giustizia-amministrativa\.it[^"]+)"[^>]*>([\s\S]*?)<\/a>/);
+    if (!h3 || !prov) continue; // newsletter e avvisi non hanno un provvedimento collegato
+    const title = clean(h3[3]).replace(/^News UM n\.\s*\d+\/\d{4}\.\s*/i, '');
+    const estremi = clean(prov[2]).replace(/\s+[–-]\s+Pres\..*$/, '');
+    const court = gaCourt(estremi);
+    const tipo = /\bordinanza\b/i.test(estremi) ? 'Ordinanza' : /\bparere\b/i.test(estremi) ? 'Parere' : 'Sentenza';
+    const forced = ['amministrativo'];
+    out.push(withClass({
+      id: `ga-${h3[2]}`,
+      source: 'ga',
+      sourceLabel: court.label,
+      kind: `${tipo} ${court.kind}`,
+      title: truncate(title, 260),
+      subtitle: estremi,
+      summary: '',
+      url: decodeEntities(prov[1]),
+      date: sanitizeDate(created),
+      areas: classify(title, forced),
+      weight: /Sicilia|Siciliana/i.test(estremi) ? 3 : 2,
+    }, title, forced));
+  }
+  return out;
+}
+
+export const giustiziaAmministrativa = {
+  id: 'ga',
+  label: 'Giustizia amministrativa',
+  url: 'https://www.giustizia-amministrativa.it/archivio-in-evidenza-ufficio-massimario',
+  async fetch() {
+    return parseGiustiziaAmministrativa(await fetchText(this.url));
+  },
+};
+
+export const SOURCES = [gazzettaSG, gazzettaS1, cassazionePenale, cassazioneCivile, giustiziaAmministrativa, curiaUE, agenziaEntrate, abf];
