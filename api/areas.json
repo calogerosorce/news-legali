@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-07T13:44:46.706Z",
+ "updatedAt": "2026-12-07T13:45:01.639Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 32,
+   "count": 33,
    "url": "api/penale.json"
   },
   {
    "id": "civile",
    "label": "Civile",
-   "count": 19,
+   "count": 20,
    "url": "api/civile.json"
   },
   {
