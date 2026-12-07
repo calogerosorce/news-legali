@@ -125,7 +125,7 @@ export const AREAS = {
       '!usucapione', '!usucapit', '!diritti reali', '!diritto reale', '!diritto di proprieta', '!azione di rivendicazione',
       '!rivendicazione della proprieta', '!regolamento di confini', '!servitu', '!usufrutto', '!enfiteusi', '!diritto di superficie',
       '!comunione', '!divisione giudiziale', '!scioglimento della comunione', '!distanze legali', '!distanze tra costruzioni',
-      '!azione di reintegrazione', '!azione di manutenzione', '!azioni possessorie', '!spoglio', '=possesso', '=possessore',
+      '!azione di reintegrazione', '!azione di manutenzione', '!azioni possessorie', '!spoglio', '!possesso ad usucapionem', '!possesso utile', '!tutela del possesso', '!possessore',
       '!condominio', '!condomin', '!amministratore di condominio', '!parti comuni', '!regolamento condominiale',
       '!locazione', '!locazioni', '!conduttore', '!locatore', '!sfratto', '!convalida di sfratto', '!canone di locazione',
       '!comodato', '!compravendita immobiliare', '!contratto preliminare', '!vizi dell\'immobile', '!registri immobiliari',

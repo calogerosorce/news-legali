@@ -538,7 +538,7 @@ export function parseGiustiziaAmministrativa(html) {
     const prov = part.match(/<a target="_blank" href="(https:\/\/portali\.giustizia-amministrativa\.it[^"]+)"[^>]*>([\s\S]*?)<\/a>/);
     if (!h3 || !prov) continue; // newsletter e avvisi non hanno un provvedimento collegato
     const title = clean(h3[3]).replace(/^News UM n\.\s*\d+\/\d{4}\.\s*/i, '');
-    const estremi = clean(prov[2]).replace(/\s+[–-]\s+Pres\..*$/, '');
+    const estremi = clean(prov[2]).replace(/\s*[–-]\s*Pres\..*$/, '');
     const court = gaCourt(estremi);
     const tipo = /\bordinanza\b/i.test(estremi) ? 'Ordinanza' : /\bparere\b/i.test(estremi) ? 'Parere' : 'Sentenza';
     const forced = ['amministrativo'];
