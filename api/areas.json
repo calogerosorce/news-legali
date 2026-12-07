@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:39:50.589Z",
+ "updatedAt": "2026-12-07T14:42:07.965Z",
  "areas": [
   {
    "id": "penale",
@@ -52,7 +52,7 @@
   {
    "id": "immobili",
    "label": "Proprietà, immobili e mediazione",
-   "count": 4,
+   "count": 3,
    "url": "api/immobili.json"
   },
   {

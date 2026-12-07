@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:39:50.589Z",
+ "updatedAt": "2026-12-07T14:42:07.965Z",
  "items": [
   {
    "id": "ga-105486-2369",
@@ -364,8 +364,7 @@
    "date": "2026-12-03",
    "areas": [
     "amministrativo",
-    "penale",
-    "immobili"
+    "penale"
    ],
    "weight": 2,
    "_ct": "Guardia di finanza: natura delle procedure riservate di reclutamento, possesso dei requisiti morali ed effetti della riabilitazione penale.",
@@ -579,7 +578,7 @@
    "sourceLabel": "Consiglio di Stato",
    "kind": "Sentenza Cons. Stato",
    "title": "Tutti gli affidamenti diretti in favore di società sotto il controllo di società quotate in Borsa cessano automaticamente in data 31 dicembre 2018.",
-   "subtitle": "Consiglio di Stato, sezione IV, 23 novembre 2026, n. 8595- Pres. Carbone, Est. Martino",
+   "subtitle": "Consiglio di Stato, sezione IV, 23 novembre 2026, n. 8595",
    "summary": "",
    "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202601166&nomeFile=202608595_11.html&subDir=Provvedimenti",
    "date": "2026-12-02",
