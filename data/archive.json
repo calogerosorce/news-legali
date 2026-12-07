@@ -1,6 +1,87 @@
 {
- "updatedAt": "2026-12-07T13:52:44.956Z",
+ "updatedAt": "2026-12-07T14:39:50.589Z",
  "items": [
+  {
+   "id": "ga-105486-2369",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR Sicilia",
+   "title": "Pianificazione faunistico-venatoria: obbligo di revisione del piano e riflessi sul calendario venatorio.",
+   "subtitle": "T.a.r. per la Sicilia, sezione III, 30 ottobre 2026, n. 2953",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_pa&nrg=202601455&nomeFile=202602953_01.pdf&subDir=Provvedimenti",
+   "date": "2026-12-07",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 3,
+   "_ct": "Pianificazione faunistico-venatoria: obbligo di revisione del piano e riflessi sul calendario venatorio.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2370",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Magistratura militare: clausola di compatibilità e divieto di terzo mandato direttivo consecutivo del Procuratore generale militare.",
+   "subtitle": "T.a.r. per Lazio, sezione I-bis, 11 novembre 2026, n. 17848",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_rm&nrg=202606382&nomeFile=202617848_01.html&subDir=Provvedimenti",
+   "date": "2026-12-07",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Magistratura militare: clausola di compatibilità e divieto di terzo mandato direttivo consecutivo del Procuratore generale militare.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2366",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Sull'esclusione delle offerte anormalmente basse negli appalti sottosoglia.",
+   "subtitle": "Consiglio di Stato, sezione V, 18 novembre 2026, n. 8432",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202604989&nomeFile=202608432_11.html&subDir=Provvedimenti",
+   "date": "2026-12-07",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Sull'esclusione delle offerte anormalmente basse negli appalti sottosoglia.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2363",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Equivalenza delle tutele tra contratti collettivi e impegni dell'offerente esterni al CCNL.",
+   "subtitle": "Consiglio di Stato, sezione VII, 14 settembre 2026, n. 6874",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202602280&nomeFile=202606874_11.pdf&subDir=Provvedimenti",
+   "date": "2026-12-07",
+   "areas": [
+    "amministrativo",
+    "lavoro"
+   ],
+   "weight": 2,
+   "_ct": "Equivalenza delle tutele tra contratti collettivi e impegni dell'offerente esterni al CCNL.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
   {
    "id": "cass-SZP54113",
    "source": "cass-pen",
@@ -42,6 +123,26 @@
    "firstSeen": "2026-12-07T13:45:01.639Z"
   },
   {
+   "id": "ga-105486-2361",
+   "source": "ga",
+   "sourceLabel": "Consiglio di giustizia amministrativa per la Regione Siciliana",
+   "kind": "Sentenza CGARS",
+   "title": "L’incostituzionalità di una legge che prevede il silenzio-assenso travolge i provvedimenti taciti per i quali sia ancora esercitabile l’autotutela.",
+   "subtitle": "Consiglio di giustizia amministrativa per la Regione Siciliana, sezione giurisdizionale, 20 ottobre 2026, n. 678",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cgagiur&nrg=202300324&nomeFile=202600678_11.html&subDir=Provvedimenti",
+   "date": "2026-12-04",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 3,
+   "_ct": "L’incostituzionalità di una legge che prevede il silenzio-assenso travolge i provvedimenti taciti per i quali sia ancora esercitabile l’autotutela.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
    "id": "gu-26G00240",
    "source": "gu-sg",
    "sourceLabel": "Gazzetta Ufficiale",
@@ -76,6 +177,66 @@
    "_ct": " DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 226 Recepimento degli accordi sindacali relativi al triennio 2025-2027 per il personale delle forze di polizia ad ordinamento civile e militare.",
    "_fa": [],
    "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
+  {
+   "id": "ga-105486-2362",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Mutamento di destinazione d'uso da magazzino o deposito a residenziale: necessità del permesso di costruire e irrilevanza autonoma dei singoli vani interni.",
+   "subtitle": "Consiglio di Stato, sezione II, 23 ottobre 2026, n. 7731",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/visualizza/?nodeRef=&schema=cds&nrg=202504276&nomeFile=202607731_11.pdf&subDir=Provvedimenti",
+   "date": "2026-12-04",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Mutamento di destinazione d'uso da magazzino o deposito a residenziale: necessità del permesso di costruire e irrilevanza autonoma dei singoli vani interni.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2360",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Incandidabilità del consigliere comunale ed effetti sul premio di maggioranza.",
+   "subtitle": "T.a.r. per la Campania, sezione II, 27 novembre 2026, n. 7002",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_na&nrg=202604752&nomeFile=202607002_01.html&subDir=Provvedimenti",
+   "date": "2026-12-04",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Incandidabilità del consigliere comunale ed effetti sul premio di maggioranza.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2359",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Affidamento diretto del servizio di smaltimento dei rifiuti tra concorrenza e prossimità territoriale.",
+   "subtitle": "T.a.r. per il Lazio, sezione II-bis, 3 novembre 2026, n. 17388",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_rm&nrg=202606259&nomeFile=202617388_01.html&subDir=Provvedimenti",
+   "date": "2026-12-04",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Affidamento diretto del servizio di smaltimento dei rifiuti tra concorrenza e prossimità territoriale.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
   },
   {
    "id": "gu-26A06318",
@@ -130,6 +291,88 @@
    "_ct": "MINISTERO DELL'ECONOMIA E DELLE FINANZE COMUNICATO Verifica, per l'anno 2025, del rispetto della data di trasmissione dei dati di consuntivo o preconsuntivo relativi all'esercizio 2025 alla Banca dati delle amministrazioni pubbliche (BDAP) e irrogazione delle relative sanzioni.",
    "_fa": [],
    "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
+  {
+   "id": "ga-105486-2357",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
+   "subtitle": "Consiglio di Stato, sezione III, 3 novembre 2026, n. 7963",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202406316&nomeFile=202607963_11.html&subDir=Provvedimenti",
+   "date": "2026-12-03",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2356",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Sul difetto di motivazione del provvedimento di ripristino in caso di mutamento di destinazione d'uso.",
+   "subtitle": "Consiglio di Stato, sezione IV, 5 novembre 2026, n. 8060",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202407132&nomeFile=202608060_11.pdf&subDir=Provvedimenti",
+   "date": "2026-12-03",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Sul difetto di motivazione del provvedimento di ripristino in caso di mutamento di destinazione d'uso.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2355",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Proroga delle concessioni demaniali marittime gestite per finalità turistico-ricreative.",
+   "subtitle": "T.a.r. per il Lazio, sezione V-ter, 5 novembre 2026, n. 17535",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_rm&nrg=202407563&nomeFile=202617535_01.html&subDir=Provvedimenti",
+   "date": "2026-12-03",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Proroga delle concessioni demaniali marittime gestite per finalità turistico-ricreative.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2354",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Guardia di finanza: natura delle procedure riservate di reclutamento, possesso dei requisiti morali ed effetti della riabilitazione penale.",
+   "subtitle": "Consiglio di Stato, sezione II, 13 novembre 2026, n. 8294",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202600813&nomeFile=202608294_11.pdf&subDir=Provvedimenti",
+   "date": "2026-12-03",
+   "areas": [
+    "amministrativo",
+    "penale",
+    "immobili"
+   ],
+   "weight": 2,
+   "_ct": "Guardia di finanza: natura delle procedure riservate di reclutamento, possesso dei requisiti morali ed effetti della riabilitazione penale.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
   },
   {
    "id": "cass-SZP54067",
@@ -310,6 +553,87 @@
    "firstSeen": "2026-12-03T02:43:33.636Z"
   },
   {
+   "id": "ga-105486-2352",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
+   "subtitle": "T.a.r. per la Campania, sezione V, 30 ottobre 2026, n. 6147",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_na&nrg=202601954&nomeFile=202606147_01.html&subDir=Provvedimenti",
+   "date": "2026-12-02",
+   "areas": [
+    "amministrativo",
+    "tributario"
+   ],
+   "weight": 2,
+   "_ct": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2351",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Tutti gli affidamenti diretti in favore di società sotto il controllo di società quotate in Borsa cessano automaticamente in data 31 dicembre 2018.",
+   "subtitle": "Consiglio di Stato, sezione IV, 23 novembre 2026, n. 8595- Pres. Carbone, Est. Martino",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202601166&nomeFile=202608595_11.html&subDir=Provvedimenti",
+   "date": "2026-12-02",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Tutti gli affidamenti diretti in favore di società sotto il controllo di società quotate in Borsa cessano automaticamente in data 31 dicembre 2018.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-158197-422",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Ordinanza TAR",
+   "title": "Il T.a.r. per la Toscana interroga la Corte di giustizia UE sui regolamenti IPI.",
+   "subtitle": "T.a.r. per la Toscana, sezione III, ordinanza 29 ottobre 2026, n. 2080",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_fi&nrg=202601322&nomeFile=202602080_08.pdf&subDir=Provvedimenti",
+   "date": "2026-12-02",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Il T.a.r. per la Toscana interroga la Corte di giustizia UE sui regolamenti IPI.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2350",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Interpretazione delle clausole del bando per l'accesso alla dirigenza pubblica: requisiti di accesso e valutazione dei titoli.",
+   "subtitle": "T.a.r. per la Lombardia, sezione III, 16 novembre 2026, n. 5153",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_mi&nrg=202601025&nomeFile=202605153_01.html&subDir=Provvedimenti",
+   "date": "2026-12-02",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Interpretazione delle clausole del bando per l'accesso alla dirigenza pubblica: requisiti di accesso e valutazione dei titoli.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
    "id": "cass-SZP54044",
    "source": "cass-pen",
    "sourceLabel": "Corte di Cassazione",
@@ -386,6 +710,27 @@
    "_ct": " LEGGE 30 novembre 2026, n. 221 Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche.",
    "_fa": [],
    "firstSeen": "2026-12-02T03:08:12.720Z"
+  },
+  {
+   "id": "ga-105486-2348",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Su tempi e modalità di liquidazione dei compensi agli avvocati degli enti pubblici.",
+   "subtitle": "Consiglio di Stato, sezione V, 3 novembre 2026, n. 8025",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202602339&nomeFile=202608025_11.pdf&subDir=Provvedimenti",
+   "date": "2026-12-01",
+   "areas": [
+    "amministrativo",
+    "professione"
+   ],
+   "weight": 2,
+   "_ct": "Su tempi e modalità di liquidazione dei compensi agli avvocati degli enti pubblici.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
   },
   {
    "id": "cass-SZC53990",
