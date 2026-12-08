@@ -1,6 +1,86 @@
 {
- "updatedAt": "2026-12-07T14:42:54.153Z",
+ "updatedAt": "2026-12-08T04:30:16.778Z",
  "items": [
+  {
+   "id": "ga-105486-2357",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
+   "subtitle": "Consiglio di Stato, sezione III, 3 novembre 2026, n. 7963",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202406316&nomeFile=202607963_11.html&subDir=Provvedimenti",
+   "date": "2026-12-08",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ga-105486-2352",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
+   "subtitle": "T.a.r. per la Campania, sezione V, 30 ottobre 2026, n. 6147",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_na&nrg=202601954&nomeFile=202606147_01.html&subDir=Provvedimenti",
+   "date": "2026-12-08",
+   "areas": [
+    "amministrativo",
+    "tributario"
+   ],
+   "weight": 2,
+   "_ct": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "gu-26G00245",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto legislativo",
+   "title": "Attuazione dell'articolo 2 della direttiva (UE) 2025/516 del Consiglio, dell'11 marzo 2025, che modifica la direttiva 2006/112/CE per quanto riguarda le norme IVA per l'era digitale.",
+   "subtitle": "Decreto legislativo 18 novembre 2026, n. 227 — G.U. Serie Generale n. 285 del 07-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/SG",
+   "date": "2026-12-07",
+   "areas": [
+    "tributario",
+    "ue"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO LEGISLATIVO 18 novembre 2026, n. 227 Attuazione dell'articolo 2 della direttiva (UE) 2025/516 del Consiglio, dell'11 marzo 2025, che modifica la direttiva 2006/112/CE per quanto riguarda le norme IVA per l'era digitale.",
+   "_fa": [],
+   "firstSeen": "2026-12-08T04:30:16.778Z"
+  },
+  {
+   "id": "ga-105486-2371",
+   "source": "ga",
+   "sourceLabel": "Consiglio di giustizia amministrativa per la Regione Siciliana",
+   "kind": "Sentenza CGARS",
+   "title": "Silenzio-assenso in materia edilizia: tacitamente abrogate le disposizioni regionali incompatibili con la disciplina statale.",
+   "subtitle": "Consiglio di giustizia amministrativa per la Regione Siciliana, sezione giurisdizionale, 9 novembre 2026, n. 757",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cgagiur&nrg=202400611&nomeFile=202600757_11.html&subDir=Provvedimenti",
+   "date": "2026-12-07",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 3,
+   "_ct": "Silenzio-assenso in materia edilizia: tacitamente abrogate le disposizioni regionali incompatibili con la disciplina statale.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-08T04:30:16.778Z"
+  },
   {
    "id": "ga-105486-2369",
    "source": "ga",
@@ -121,6 +201,43 @@
     "civile"
    ],
    "firstSeen": "2026-12-07T13:45:01.639Z"
+  },
+  {
+   "id": "gu-26A06417",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto ministeriale",
+   "title": "Soppressione della quinta serie speciale della Gazzetta Ufficiale della Repubblica italiana, relativa ai contratti pubblici.",
+   "subtitle": "Ministero della giustizia - decreto 17 novembre 2026 — G.U. Serie Generale n. 285 del 07-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06417/SG",
+   "date": "2026-12-07",
+   "areas": [
+    "amministrativo",
+    "professione"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DELLA GIUSTIZIA DECRETO 17 novembre 2026 Soppressione della quinta serie speciale della Gazzetta Ufficiale della Repubblica italiana, relativa ai contratti pubblici.",
+   "_fa": [],
+   "firstSeen": "2026-12-08T04:30:16.778Z"
+  },
+  {
+   "id": "gu-26A06388",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Comunicato concernente l'approvazione delle modifiche allo statuto adottate dal Comitato dei delegati con delibera in data 26 novembre 2024.",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - comunicato — G.U. Serie Generale n. 285 del 07-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06388/SG",
+   "date": "2026-12-07",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI COMUNICATO Comunicato concernente l'approvazione delle modifiche allo statuto adottate dal Comitato dei delegati con delibera in data 26 novembre 2024.",
+   "_fa": [],
+   "firstSeen": "2026-12-08T04:30:16.778Z"
   },
   {
    "id": "ga-105486-2361",
@@ -291,26 +408,6 @@
    "_ct": "MINISTERO DELL'ECONOMIA E DELLE FINANZE COMUNICATO Verifica, per l'anno 2025, del rispetto della data di trasmissione dei dati di consuntivo o preconsuntivo relativi all'esercizio 2025 alla Banca dati delle amministrazioni pubbliche (BDAP) e irrogazione delle relative sanzioni.",
    "_fa": [],
    "firstSeen": "2026-12-04T22:37:53.666Z"
-  },
-  {
-   "id": "ga-105486-2357",
-   "source": "ga",
-   "sourceLabel": "Consiglio di Stato",
-   "kind": "Sentenza Cons. Stato",
-   "title": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
-   "subtitle": "Consiglio di Stato, sezione III, 3 novembre 2026, n. 7963",
-   "summary": "",
-   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202406316&nomeFile=202607963_11.html&subDir=Provvedimenti",
-   "date": "2026-12-03",
-   "areas": [
-    "amministrativo"
-   ],
-   "weight": 2,
-   "_ct": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
-   "_fa": [
-    "amministrativo"
-   ],
-   "firstSeen": "2026-12-07T14:39:50.589Z"
   },
   {
    "id": "ga-105486-2356",
@@ -550,27 +647,6 @@
    "_ct": "n. 208 SENTENZA 21 ottobre - 1 dicembre 2026 Ordinamento giudiziario - Giudice onorario - Procedure valutative di conferma, introdotte dalla legge n. 234 del 2021 - Previsione che il loro superamento comporta rinuncia a ogni ulteriore pretesa di qualsivoglia natura conseguente al rapporto onorario pregresso - Denunciata violazione del diritto di difesa, del principio del giusto processo e del diritto, europeo e convenzionale, alla effettività d…",
    "_fa": [],
    "firstSeen": "2026-12-03T02:43:33.636Z"
-  },
-  {
-   "id": "ga-105486-2352",
-   "source": "ga",
-   "sourceLabel": "Giustizia amministrativa",
-   "kind": "Sentenza TAR",
-   "title": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
-   "subtitle": "T.a.r. per la Campania, sezione V, 30 ottobre 2026, n. 6147",
-   "summary": "",
-   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_na&nrg=202601954&nomeFile=202606147_01.html&subDir=Provvedimenti",
-   "date": "2026-12-02",
-   "areas": [
-    "amministrativo",
-    "tributario"
-   ],
-   "weight": 2,
-   "_ct": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
-   "_fa": [
-    "amministrativo"
-   ],
-   "firstSeen": "2026-12-07T14:39:50.589Z"
   },
   {
    "id": "ga-105486-2351",
