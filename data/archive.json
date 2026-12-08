@@ -1,47 +1,6 @@
 {
- "updatedAt": "2026-12-08T04:30:16.778Z",
+ "updatedAt": "2026-12-08T18:50:26.588Z",
  "items": [
-  {
-   "id": "ga-105486-2357",
-   "source": "ga",
-   "sourceLabel": "Consiglio di Stato",
-   "kind": "Sentenza Cons. Stato",
-   "title": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
-   "subtitle": "Consiglio di Stato, sezione III, 3 novembre 2026, n. 7963",
-   "summary": "",
-   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202406316&nomeFile=202607963_11.html&subDir=Provvedimenti",
-   "date": "2026-12-08",
-   "areas": [
-    "amministrativo"
-   ],
-   "weight": 2,
-   "_ct": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
-   "_fa": [
-    "amministrativo"
-   ],
-   "firstSeen": "2026-12-07T14:39:50.589Z"
-  },
-  {
-   "id": "ga-105486-2352",
-   "source": "ga",
-   "sourceLabel": "Giustizia amministrativa",
-   "kind": "Sentenza TAR",
-   "title": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
-   "subtitle": "T.a.r. per la Campania, sezione V, 30 ottobre 2026, n. 6147",
-   "summary": "",
-   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_na&nrg=202601954&nomeFile=202606147_01.html&subDir=Provvedimenti",
-   "date": "2026-12-08",
-   "areas": [
-    "amministrativo",
-    "tributario"
-   ],
-   "weight": 2,
-   "_ct": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
-   "_fa": [
-    "amministrativo"
-   ],
-   "firstSeen": "2026-12-07T14:39:50.589Z"
-  },
   {
    "id": "gu-26G00245",
    "source": "gu-sg",
@@ -410,6 +369,26 @@
    "firstSeen": "2026-12-04T22:37:53.666Z"
   },
   {
+   "id": "ga-105486-2357",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Sentenza Cons. Stato",
+   "title": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
+   "subtitle": "Consiglio di Stato, sezione III, 3 novembre 2026, n. 7963",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202406316&nomeFile=202607963_11.html&subDir=Provvedimenti",
+   "date": "2026-12-03",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Non costituisce causa incolpevole di decadenza la ricezione della comunicazione del provvedimento amministrativo nella casella \"spam\" della e-mail PEC.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
    "id": "ga-105486-2356",
    "source": "ga",
    "sourceLabel": "Consiglio di Stato",
@@ -647,6 +626,27 @@
    "_ct": "n. 208 SENTENZA 21 ottobre - 1 dicembre 2026 Ordinamento giudiziario - Giudice onorario - Procedure valutative di conferma, introdotte dalla legge n. 234 del 2021 - Previsione che il loro superamento comporta rinuncia a ogni ulteriore pretesa di qualsivoglia natura conseguente al rapporto onorario pregresso - Denunciata violazione del diritto di difesa, del principio del giusto processo e del diritto, europeo e convenzionale, alla effettività d…",
    "_fa": [],
    "firstSeen": "2026-12-03T02:43:33.636Z"
+  },
+  {
+   "id": "ga-105486-2352",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
+   "subtitle": "T.a.r. per la Campania, sezione V, 30 ottobre 2026, n. 6147",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_na&nrg=202601954&nomeFile=202606147_01.html&subDir=Provvedimenti",
+   "date": "2026-12-02",
+   "areas": [
+    "amministrativo",
+    "tributario"
+   ],
+   "weight": 2,
+   "_ct": "Risoluzione della concessione in finanza di progetto per modifica sostanziale imposta da sopravvenienze normative e limiti del riequilibrio del PEF.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
   },
   {
    "id": "ga-105486-2351",
