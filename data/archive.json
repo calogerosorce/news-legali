@@ -1,6 +1,80 @@
 {
- "updatedAt": "2026-12-09T16:32:01.659Z",
+ "updatedAt": "2026-12-09T21:25:20.932Z",
  "items": [
+  {
+   "id": "gu-26G00246",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Misure di consolidamento e sviluppo del settore agricolo.",
+   "subtitle": "Legge 27 novembre 2026, n. 228 — G.U. Serie Generale n. 286 del 09-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/09/26G00246/SG",
+   "date": "2026-12-09",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 27 novembre 2026, n. 228 Misure di consolidamento e sviluppo del settore agricolo.",
+   "_fa": [],
+   "firstSeen": "2026-12-09T21:25:20.932Z"
+  },
+  {
+   "id": "gu-T-260209",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Processo penale - Sospensione del procedimento con messa alla prova - Ambito di applicazione dell'istituto - Favoreggiamento reale (379 cod. pen.) - Esclusione - Irragionevole disparità di trattamento rispetto al delitto di ricettazione…",
+   "subtitle": "Sentenza n. 209 19 ottobre - 3 dicembre 2026 — G.U. 1ª Serie Speciale n. 49 del 09-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-09&atto.codiceRedazionale=T-260209",
+   "date": "2026-12-09",
+   "areas": [
+    "penale"
+   ],
+   "weight": 3,
+   "_ct": "n. 209 SENTENZA 19 ottobre - 3 dicembre 2026 Processo penale - Sospensione del procedimento con messa alla prova - Ambito di applicazione dell'istituto - Favoreggiamento reale (379 cod. pen.) - Esclusione - Irragionevole disparità di trattamento rispetto al delitto di ricettazione - Illegittimità costituzionale in parte qua. - Codice penale, art. 168-bis, primo comma. - Costituzione, art. 3.…",
+   "_fa": [],
+   "firstSeen": "2026-12-09T21:25:20.932Z"
+  },
+  {
+   "id": "gu-T-260210",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Ordinanza Corte cost.",
+   "title": "Giudizio costituzionale - Contraddittorio - Giudizio di legittimità costituzionale, promosso dal TAR Lombardia, avente a oggetto la previsione che, in ordine all'esame di Stato per l'abilitazione all'esercizio della professione di…",
+   "subtitle": "Ordinanza n. 210 16 novembre - 3 dicembre 2026 — G.U. 1ª Serie Speciale n. 49 del 09-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-09&atto.codiceRedazionale=T-260210",
+   "date": "2026-12-09",
+   "areas": [
+    "amministrativo",
+    "professione"
+   ],
+   "weight": 3,
+   "_ct": "n. 210 ORDINANZA 16 novembre - 3 dicembre 2026 Giudizio costituzionale - Contraddittorio - Giudizio di legittimità costituzionale, promosso dal TAR Lombardia, avente a oggetto la previsione che, in ordine all'esame di Stato per l'abilitazione all'esercizio della professione di avvocato, differisce l'entrata in vigore, anche per la sessione dell'anno 2024, dell'obbligo per la commissione esaminatrice di offrire una motivazione rafforzata, e non limitata…",
+   "_fa": [],
+   "firstSeen": "2026-12-09T21:25:20.932Z"
+  },
+  {
+   "id": "gu-T-260211",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Ordinamento penitenziario - Remunerazione per i detenuti che lavorano alle dipendenze dell'amministrazione penitenziaria - Fissazione «in misura pari ai due terzi» del trattamento economico previsto dai contratti collettivi, anzichè «in…",
+   "subtitle": "Sentenza n. 211 21 ottobre - 4 dicembre 2026 — G.U. 1ª Serie Speciale n. 49 del 09-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-09&atto.codiceRedazionale=T-260211",
+   "date": "2026-12-09",
+   "areas": [
+    "penale",
+    "lavoro"
+   ],
+   "weight": 3,
+   "_ct": "n. 211 SENTENZA 21 ottobre - 4 dicembre 2026 Ordinamento penitenziario - Remunerazione per i detenuti che lavorano alle dipendenze dell'amministrazione penitenziaria - Fissazione «in misura pari ai due terzi» del trattamento economico previsto dai contratti collettivi, anzichè «in misura non inferiore ai due terzi» - Violazione dei principi di proporzionalità, sufficienza e adeguatezza della retribuzione e di finalità rieducativa della pena - Illegitt…",
+   "_fa": [],
+   "firstSeen": "2026-12-09T21:25:20.932Z"
+  },
   {
    "id": "ga-105486-2376",
    "source": "ga",
@@ -181,6 +255,38 @@
     "amministrativo"
    ],
    "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ade-trategovitportaleprovvedimentodel9122026",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Modifica ai fogli avvertenze della cartella di pagamento ai sensi dell’articolo 25 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, confluito nell’articolo 101 del Testo unico in materia di versamenti e di…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/provvedimento-del-9/12/2026",
+   "date": "2026-12-09",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-09T21:25:20.932Z"
+  },
+  {
+   "id": "ade-e2026pdf40956f55cb18b3a5de19e12423efef2a",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Modifiche al provvedimento del Direttore dell’Agenzia delle entrate del 13 ottobre 2026, n. 278149, recante la dismissione delle credenziali Sister per l’accesso ai servizi telematici di pubblicità immobiliare e catastali e modalità di…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10549682/AGEDC001_417615_2026_3103.pdf+Provvedimento+credenziali+sister+del+9+dicembre+2026.pdf/40956f55-cb18-b3a5-de19-e12423efef2a",
+   "date": "2026-12-09",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-09T21:25:20.932Z"
   },
   {
    "id": "ade-ONTAF3857a83f72cda4cfc7c0eedbe20ac52a0a0",
