@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T10:36:57.421Z",
+ "updatedAt": "2026-12-09T10:38:12.001Z",
  "areas": [
   {
    "id": "penale",
@@ -16,7 +16,7 @@
   {
    "id": "bancario",
    "label": "Bancario e finanziario",
-   "count": 7,
+   "count": 6,
    "url": "api/bancario.json"
   },
   {
@@ -106,7 +106,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 25,
+   "count": 26,
    "url": "api/generale.json"
   }
  ]

@@ -276,7 +276,8 @@ const EXCLUDE = {
 };
 
 export function classify(text, forced = []) {
-  const scores = scoreAreas(text);
+  // "banca dati" non riguarda le banche
+  const scores = scoreAreas(String(text).replace(/\bbanch?[ae] dati\b/gi, ' '));
   for (const [id, re] of Object.entries(EXCLUDE)) if (re.test(text) && !forced.includes(id)) delete scores[id];
   const weak = { professione: 2, amministrativo: 2, civile: 2, famiglia: 2, ue: 1 };
   const areas = new Set(forced);
