@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T16:31:46.983Z",
+ "updatedAt": "2026-12-09T16:32:01.659Z",
  "items": [
   {
    "id": "ga-105486-2376",
@@ -20,6 +20,26 @@
     "amministrativo"
    ],
    "firstSeen": "2026-12-09T10:36:57.421Z"
+  },
+  {
+   "id": "ga-105486-2377",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Avvalimento infragruppo e autonomia delle società controllate.",
+   "subtitle": "T.a.r. per il Lazio, sezione I-bis, 2 novembre 2026, n. 17294",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/visualizza/?nodeRef=&schema=tar_rm&nrg=202606867&nomeFile=202617294_01.html&subDir=Provvedimenti",
+   "date": "2026-12-09",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Avvalimento infragruppo e autonomia delle società controllate.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-09T16:32:01.659Z"
   },
   {
    "id": "ga-158197-424",
@@ -161,6 +181,86 @@
     "amministrativo"
    ],
    "firstSeen": "2026-12-07T14:39:50.589Z"
+  },
+  {
+   "id": "ade-ONTAF3857a83f72cda4cfc7c0eedbe20ac52a0a0",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Aggiornamento dell’Archivio Comuni e Stati Esteri a seguito del cambio di denominazione del Comune di Montà in Montà d’Alba (CN) (risoluzione n. 48)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506768/Risoluzione+n.+48+del+9+dicembre+2026++cambio+denominazione+MONTA_F385/7a83f72c-da4c-fc7c-0eed-be20ac52a0a0",
+   "date": "2026-12-09",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-09T16:32:01.659Z"
+  },
+  {
+   "id": "ade-n24320260664148bc0167907042b233317e16712",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Fattura emessa dal GSE in regime di inversione contabile per rettifica prezzo versato al produttore di energia – Articolo 17, comma 6, lettera d–quater, decreto del Presidente della Repubblica n. 633 del 1972 – Natura – Nota di variazione…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+243_2026/0664148b-c016-7907-042b-233317e16712",
+   "date": "2026-12-09",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-09T16:32:01.659Z"
+  },
+  {
+   "id": "ade-n242202667282fef4651ab8867c1663f58652755",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Articolo 1, commi 42 e 43, Legge 30 dicembre 2025, n. 199 – Plusvalenza Immobiliare realizzata nel 2025 – determinazione acconti 2026 con metodo previsionale (risposta n. 242)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+242_2026/67282fef-4651-ab88-67c1-663f58652755",
+   "date": "2026-12-09",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-09T16:32:01.659Z"
+  },
+  {
+   "id": "ade-n2412026859c2cf764cdc9469f1c4054101b7592",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Spese di istruzione universitaria – Detraibilità delle spese sostenute per un master attivato da un'università pubblica ed erogato da una fondazione privata – Articolo 15, comma 1, lettera e), del TUIR (risposta n. 241)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+241_2026/859c2cf7-64cd-c946-9f1c-4054101b7592",
+   "date": "2026-12-09",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-09T16:32:01.659Z"
+  },
+  {
+   "id": "ade-n239202657ac23aae5fab80ae86cc7e584c7f048",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Trattamento fiscale delle fattispecie contabili derivanti dalla prassi del c.d. ''fast closing'' (risposta n. 239)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+239_2026/57ac23aa-e5fa-b80a-e86c-c7e584c7f048",
+   "date": "2026-12-09",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-09T16:32:01.659Z"
   },
   {
    "id": "curia-1000090480",
