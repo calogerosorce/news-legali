@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T10:38:12.001Z",
+ "updatedAt": "2026-12-09T10:38:37.266Z",
  "areas": [
   {
    "id": "penale",
@@ -82,7 +82,7 @@
   {
    "id": "amministrativo",
    "label": "Amministrativo",
-   "count": 31,
+   "count": 32,
    "url": "api/amministrativo.json"
   },
   {

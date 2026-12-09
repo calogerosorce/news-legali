@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T10:38:12.001Z",
+ "updatedAt": "2026-12-09T10:38:37.266Z",
  "items": [
   {
    "id": "ga-105486-2376",
@@ -20,6 +20,26 @@
     "amministrativo"
    ],
    "firstSeen": "2026-12-09T10:36:57.421Z"
+  },
+  {
+   "id": "ga-158197-424",
+   "source": "ga",
+   "sourceLabel": "Consiglio di Stato",
+   "kind": "Ordinanza Cons. Stato",
+   "title": "Primari senza concorso: il Consiglio di Stato sottopone ancora una volta alla Corte costituzionale il riparto di giurisdizione individuato dalle Sezioni unite.",
+   "subtitle": "Consiglio di Stato, sezione III, ordinanza 25 novembre 2026, n. 8698",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=cds&nrg=202600797&nomeFile=202608698_18.pdf&subDir=Provvedimenti",
+   "date": "2026-12-09",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Primari senza concorso: il Consiglio di Stato sottopone ancora una volta alla Corte costituzionale il riparto di giurisdizione individuato dalle Sezioni unite.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-09T10:38:37.266Z"
   },
   {
    "id": "ga-105486-2375",
@@ -137,26 +157,6 @@
    ],
    "weight": 2,
    "_ct": "Interpretazione delle clausole del bando per l'accesso alla dirigenza pubblica: requisiti di accesso e valutazione dei titoli.",
-   "_fa": [
-    "amministrativo"
-   ],
-   "firstSeen": "2026-12-07T14:39:50.589Z"
-  },
-  {
-   "id": "ga-105486-2359",
-   "source": "ga",
-   "sourceLabel": "Giustizia amministrativa",
-   "kind": "Sentenza TAR",
-   "title": "Affidamento diretto del servizio di smaltimento dei rifiuti tra concorrenza e prossimità territoriale.",
-   "subtitle": "T.a.r. per il Lazio, sezione II-bis, 3 novembre 2026, n. 17388",
-   "summary": "",
-   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_rm&nrg=202606259&nomeFile=202617388_01.html&subDir=Provvedimenti",
-   "date": "2026-12-09",
-   "areas": [
-    "amministrativo"
-   ],
-   "weight": 2,
-   "_ct": "Affidamento diretto del servizio di smaltimento dei rifiuti tra concorrenza e prossimità territoriale.",
    "_fa": [
     "amministrativo"
    ],
@@ -450,6 +450,26 @@
    "_ct": " DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n. 226 Recepimento degli accordi sindacali relativi al triennio 2025-2027 per il personale delle forze di polizia ad ordinamento civile e militare.",
    "_fa": [],
    "firstSeen": "2026-12-04T22:37:53.666Z"
+  },
+  {
+   "id": "ga-105486-2359",
+   "source": "ga",
+   "sourceLabel": "Giustizia amministrativa",
+   "kind": "Sentenza TAR",
+   "title": "Affidamento diretto del servizio di smaltimento dei rifiuti tra concorrenza e prossimità territoriale.",
+   "subtitle": "T.a.r. per il Lazio, sezione II-bis, 3 novembre 2026, n. 17388",
+   "summary": "",
+   "url": "https://portali.giustizia-amministrativa.it/portale/pages/istituzionale/visualizza/?nodeRef=&schema=tar_rm&nrg=202606259&nomeFile=202617388_01.html&subDir=Provvedimenti",
+   "date": "2026-12-04",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 2,
+   "_ct": "Affidamento diretto del servizio di smaltimento dei rifiuti tra concorrenza e prossimità territoriale.",
+   "_fa": [
+    "amministrativo"
+   ],
+   "firstSeen": "2026-12-07T14:39:50.589Z"
   },
   {
    "id": "ga-105486-2362",
