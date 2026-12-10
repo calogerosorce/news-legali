@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-10T11:01:10.918Z",
+ "updatedAt": "2026-12-10T11:01:26.536Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 36,
+   "count": 37,
    "url": "api/penale.json"
   },
   {
@@ -34,7 +34,7 @@
   {
    "id": "infortunistica",
    "label": "Circolazione stradale e infortuni",
-   "count": 2,
+   "count": 3,
    "url": "api/infortunistica.json"
   },
   {
@@ -100,7 +100,7 @@
   {
    "id": "ue",
    "label": "Diritto UE",
-   "count": 19,
+   "count": 20,
    "url": "api/ue.json"
   },
   {

@@ -1,6 +1,47 @@
 {
- "updatedAt": "2026-12-10T11:01:10.918Z",
+ "updatedAt": "2026-12-10T11:01:26.536Z",
  "items": [
+  {
+   "id": "cass-SZP54136",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Esercizio abusivo dell’attività di parcheggiatore - Art. 7, comma 15-bis, d.lgs. n. 285 del 1992, come modificato dalla legge n. 54 del 2026 - Abolitio criminis parziale - Prima reiterazione della violazione - Rilevanza esclusivamente amministrativa - Seconda…",
+   "subtitle": "Quarta sezione penale — Sentenza n. 42905 ud. 29/10/2026 - deposito del 05/12/2026",
+   "summary": "Circolazione stradale",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54136",
+   "date": "2026-12-10",
+   "areas": [
+    "penale",
+    "infortunistica"
+   ],
+   "weight": 2,
+   "_ct": "Circolazione stradale Esercizio abusivo dell’attività di parcheggiatore - Art. 7, comma 15-bis, d.lgs. n. 285 del 1992, come modificato dalla legge n. 54 del 2026 - Abolitio criminis parziale - Prima reiterazione della violazione - Rilevanza esclusivamente amministrativa - Seconda reiterazione - Configurabilità del reato.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-10T11:01:26.536Z"
+  },
+  {
+   "id": "curia-1000090563",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Sentenza Corte UE",
+   "title": "Politica agricola comune: la Corte di giustizia annulla, in tutto o in parte, due sentenze del Tribunale per erronea interpretazione delle norme che disciplinano la qualificazione di «agricoltore in attività»",
+   "subtitle": "C-237/24 P Regno Unito/Commissione e C-896/24 P Ungheria/Commissione (Nozione di «agricoltore in attività») — Agricoltura",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000090552",
+   "date": "2026-12-10",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "Agricoltura Politica agricola comune: la Corte di giustizia annulla, in tutto o in parte, due sentenze del   per erronea interpretazione delle norme che disciplinano la qualificazione di «agricoltore in attività» C-237/24 P Regno Unito/Commissione e C-896/24 P Ungheria/Commissione (Nozione di «agricoltore in attività»)",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-10T11:01:26.536Z"
+  },
   {
    "id": "gu-26G00246",
    "source": "gu-sg",
