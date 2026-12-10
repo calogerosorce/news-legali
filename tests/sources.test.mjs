@@ -139,6 +139,7 @@ test('classificazione', () => {
   assert.ok(!classify('Pensione di vecchiaia e contributi previdenziali').includes('immobili'));
   assert.ok(!classify('Possesso dei requisiti morali ed effetti della riabilitazione').includes('immobili'));
   assert.ok(!classify('Trasmissione dei dati alla banca dati delle amministrazioni pubbliche').includes('bancario'));
+  assert.ok(classify('Responsabilità sanitaria - Struttura sanitaria - Consenso informato - Risarcimento').includes('sanitaria'));
   assert.ok(classify('Liquidazione controllata del sovraindebitato - Esdebitazione').includes('crisi'));
   assert.ok(classify('Esecuzione immobiliare - Professionista delegato alla vendita - Decreto di trasferimento').includes('crediti'));
   assert.ok(classify('Rinuncia all\'eredità e debiti ereditari').includes('successioni'));

@@ -93,6 +93,16 @@ export const AREAS = {
       '!monopattin', '!strade e autostrade', '!circolazione dei veicoli', '!veicoli a motore',
     ],
   },
+  sanitaria: {
+    label: 'Responsabilità medica',
+    keywords: [
+      '!responsabilita medica', '!responsabilita sanitaria', '!responsabilita professionale sanitaria', '!colpa medica', '!errore medico',
+      '!malpractice', '!legge gelli', '!gelli-bianco', '!legge 8 marzo 2017, n. 24', '!l. n. 24 del 2017', '!struttura sanitaria', '!strutture sanitarie',
+      '!esercente la professione sanitaria', '!esercenti le professioni sanitarie', '!consenso informato', '!infezione nosocomiale', '!infezioni ospedaliere',
+      '!danno da emotrasfusione', '!emotrasfusioni', '!vaccinazioni obbligatorie', '!indennizzo l. n. 210', '!azienda ospedaliera', '!aziende ospedaliere',
+      '!medico curante', '!prestazione medica', '!intervento chirurgico', '!danno iatrogeno',
+    ],
+  },
   crediti: {
     label: 'Recupero crediti ed esecuzioni',
     keywords: [
