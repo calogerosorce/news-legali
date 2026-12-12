@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-11T07:41:48.722Z",
+ "updatedAt": "2026-12-12T02:38:38.387Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 37,
+   "count": 40,
    "url": "api/penale.json"
   },
   {
    "id": "civile",
    "label": "Civile",
-   "count": 20,
+   "count": 23,
    "url": "api/civile.json"
   },
   {
@@ -46,7 +46,7 @@
   {
    "id": "crediti",
    "label": "Recupero crediti ed esecuzioni",
-   "count": 1,
+   "count": 2,
    "url": "api/crediti.json"
   },
   {
@@ -58,7 +58,7 @@
   {
    "id": "immobili",
    "label": "Proprietà, immobili e mediazione",
-   "count": 3,
+   "count": 4,
    "url": "api/immobili.json"
   },
   {
@@ -76,13 +76,13 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 30,
+   "count": 32,
    "url": "api/lavoro.json"
   },
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 52,
+   "count": 59,
    "url": "api/tributario.json"
   },
   {
