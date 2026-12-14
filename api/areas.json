@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-14T17:50:26.185Z",
+ "updatedAt": "2026-12-14T17:50:41.054Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 40,
+   "count": 42,
    "url": "api/penale.json"
   },
   {
@@ -82,7 +82,7 @@
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 59,
+   "count": 61,
    "url": "api/tributario.json"
   },
   {
@@ -94,7 +94,7 @@
   {
    "id": "immigrazione",
    "label": "Immigrazione e cittadinanza",
-   "count": 7,
+   "count": 8,
    "url": "api/immigrazione.json"
   },
   {

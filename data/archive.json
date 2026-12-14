@@ -1,6 +1,79 @@
 {
- "updatedAt": "2026-12-14T17:50:26.185Z",
+ "updatedAt": "2026-12-14T17:50:41.054Z",
  "items": [
+  {
+   "id": "cass-SZP54207",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Deposito telematico - Ricevuta di accettazione generata dal sistema - Efficacia attestativa - Sussistenza - Atto non risultante dai registri di cancelleria - Accertamenti sul codice univoco identificativo - Necessità.",
+   "subtitle": "Sesta sezione penale — Sentenza n. 43435 ud. 28/10/2026 - deposito del 11/12/2026",
+   "summary": "Procedimento penale",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54207",
+   "date": "2026-12-14",
+   "areas": [
+    "penale"
+   ],
+   "weight": 2,
+   "_ct": "Procedimento penale Deposito telematico - Ricevuta di accettazione generata dal sistema - Efficacia attestativa - Sussistenza - Atto non risultante dai registri di cancelleria - Accertamenti sul codice univoco identificativo - Necessità.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-14T17:50:41.054Z"
+  },
+  {
+   "id": "cass-SZP54210",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Mandato di arresto europeo attivo - Consegna suppletiva - Ordinanza cautelare funzionale alla emissione della richiesta di consegna - Rispetto del contraddittorio - Necessità - Esclusione - Ragioni.",
+   "subtitle": "Sesta sezione penale — Sentenza n. 43431 ud. 07/10/2026 - deposito del 11/12/2026",
+   "summary": "Rapporti giurisdizionali con autorità straniere",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54210",
+   "date": "2026-12-14",
+   "areas": [
+    "penale",
+    "immigrazione"
+   ],
+   "weight": 2,
+   "_ct": "Rapporti giurisdizionali con autorità straniere Mandato di arresto europeo attivo - Consegna suppletiva - Ordinanza cautelare funzionale alla emissione della richiesta di consegna - Rispetto del contraddittorio - Necessità - Esclusione - Ragioni.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-14T17:50:41.054Z"
+  },
+  {
+   "id": "ade-n24720265ad389067adc4b1b3c673571f29b8b2b",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Scissione parziale non proporzionale e asimmetrica a favore di società immobiliari riconducibili a distinti rami familiari – Assenza di abuso – Articolo 173 del TUIR, articolo 2, terzo comma, lett. f), del d.P.R. n. 633/1972, articolo 4…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+247_2026/5ad38906-7adc-4b1b-3c67-3571f29b8b2b",
+   "date": "2026-12-14",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-14T17:50:41.054Z"
+  },
+  {
+   "id": "ade-n24620260ca4f4c2ea6f130362ac91b888cec171",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Decadenza dall'esenzione dall'imposta sulle successioni e donazioni fruita per il trasferimento delle quote di controllo di una Holding al discendente – Irrilevanza della cessione, da parte di una Holding operativa, di partecipazioni…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+246_2026/0ca4f4c2-ea6f-1303-62ac-91b888cec171",
+   "date": "2026-12-14",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-14T17:50:41.054Z"
+  },
   {
    "id": "cass-QSP50202",
    "source": "cass-pen",
