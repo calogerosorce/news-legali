@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-14T17:50:41.054Z",
+ "updatedAt": "2026-12-14T19:42:24.888Z",
  "items": [
+  {
+   "id": "gu-26G00247",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto legislativo",
+   "title": "Attuazione della direttiva (UE) 2024/2881 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, relativa alla qualità dell'aria ambiente e per un'aria più pulita in Europa.",
+   "subtitle": "Decreto legislativo 11 novembre 2026, n. 229 — G.U. Serie Generale n. 290 del 14-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/14/26G00247/SG",
+   "date": "2026-12-14",
+   "areas": [
+    "ue"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO LEGISLATIVO 11 novembre 2026, n. 229 Attuazione della direttiva (UE) 2024/2881 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, relativa alla qualità dell'aria ambiente e per un'aria più pulita in Europa.",
+   "_fa": [],
+   "firstSeen": "2026-12-14T19:42:24.888Z"
+  },
   {
    "id": "cass-SZP54207",
    "source": "cass-pen",

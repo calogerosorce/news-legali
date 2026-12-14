@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:50:41.054Z",
+ "updatedAt": "2026-12-14T19:42:24.888Z",
  "areas": [
   {
    "id": "penale",
@@ -106,7 +106,7 @@
   {
    "id": "ue",
    "label": "Diritto UE",
-   "count": 20,
+   "count": 21,
    "url": "api/ue.json"
   },
   {
