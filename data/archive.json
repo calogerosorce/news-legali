@@ -1,6 +1,175 @@
 {
- "updatedAt": "2026-12-14T19:42:24.888Z",
+ "updatedAt": "2026-12-15T15:30:19.944Z",
  "items": [
+  {
+   "id": "cass-SZP54239",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Detenuto del quale si stia eseguendo la liberazione già disposta dall’autorità giudiziaria - Delitto di cui all’art. 391-ter cod. pen. - Configurabilità - Sussistenza - Ragioni.",
+   "subtitle": "Sesta sezione penale — Sentenza n. 43812 ud. 20/11/2026 - deposito del 14/12/2026",
+   "summary": "Delitti contro l'amministrazione della giustizia",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54239",
+   "date": "2026-12-15",
+   "areas": [
+    "penale"
+   ],
+   "weight": 2,
+   "_ct": "Delitti contro l'amministrazione della giustizia Detenuto del quale si stia eseguendo la liberazione già disposta dall’autorità giudiziaria - Delitto di cui all’art. 391-ter cod. pen. - Configurabilità - Sussistenza - Ragioni.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "cass-SZP54242",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Ispezioni, perquisizioni e sequestri negli uffici dei difensori - Garanzie di libertà di cui all’art. 103 cod. proc. pen. - Applicabilità nel caso in cui il difensore sia la persona sottoposta ad indagine - Sussistenza.",
+   "subtitle": "Sezioni Unite penale — Sentenza n. 43927 ud. 24/09/2026 - deposito del 14/12/2026",
+   "summary": "Difesa e difensori",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54242",
+   "date": "2026-12-15",
+   "areas": [
+    "penale"
+   ],
+   "weight": 2,
+   "_ct": "Difesa e Difensori Ispezioni, perquisizioni e sequestri negli uffici dei difensori - Garanzie di libertà di cui all’art. 103 cod. proc. pen. - Applicabilità nel caso in cui il difensore sia la persona sottoposta ad indagine - Sussistenza.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "cass-SZP54255",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Causa di non punibilità della particolare tenuità del fatto - Reati tributari - Applicabilità dei criteri di cui all’art. 13, comma 3-ter, d.lgs. n. 74 del 2000 - Condizioni.",
+   "subtitle": "Terza sezione penale — Sentenza n. 43256 ud. 14/10/2026 - deposito del 11/12/2026",
+   "summary": "Reato",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54255",
+   "date": "2026-12-15",
+   "areas": [
+    "penale",
+    "tributario"
+   ],
+   "weight": 2,
+   "_ct": "Reato Causa di non punibilità della particolare tenuità del fatto - Reati tributari - Applicabilità dei criteri di cui all’art. 13, comma 3-ter, d.lgs. n. 74 del 2000 - Condizioni.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "cass-SZC54245",
+   "source": "cass-civ",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. civ.",
+   "title": "Domanda proposta con la comparsa di costituzione da un convenuto contro un altro convenuto - Domanda riconvenzionale - Riconducibilità - Sussistenza - Modalità di proposizione - Istanza di differimento dell’udienza ex art. 269 c.p.c. - Necessità - Esclusione.",
+   "subtitle": "Sezioni Unite civile — Sentenza n. 31849 del 14/12/2026",
+   "summary": "Processo civile",
+   "url": "https://www.cortedicassazione.it/it/civile_dettaglio.page?contentId=SZC54245",
+   "date": "2026-12-15",
+   "areas": [
+    "civile"
+   ],
+   "weight": 2,
+   "_ct": "Processo civile Domanda proposta con la comparsa di costituzione da un convenuto contro un altro convenuto - Domanda riconvenzionale - Riconducibilità - Sussistenza - Modalità di proposizione - Istanza di differimento dell’udienza ex art. 269 c.p.c. - Necessità - Esclusione.",
+   "_fa": [
+    "civile"
+   ],
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "curia-1000090898",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Sentenza Corte UE",
+   "title": "Principio di sussidiarietà: la Corte si pronuncia, per la prima volta, sul ricorso presentato da un parlamento nazionale per violazione di tale principio",
+   "subtitle": "Assemblée nationale /Parlamento e Consiglio — Spazio di libertà, sicurezza e giustizia",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000090869",
+   "date": "2026-12-15",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "Spazio di libertà, sicurezza e giustizia Principio di sussidiarietà: la Corte si pronuncia, per la prima volta, sul ricorso presentato da un parlamento nazionale per violazione di tale principio Assemblée nationale /Parlamento e Consiglio",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "curia-1000090899",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Sentenza Corte UE",
+   "title": "Inadempimento di uno Stato: collocando un numero sproporzionato di bambini rom in scuole o classi speciali per bambini con disabilità intellettiva, la Slovacchia ha violato in modo sistematico e continuato il diritto dell’Unione",
+   "subtitle": "Commissione/Slovacchia (Discriminazione etnica nell'istruzione) — Politica sociale",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000090870",
+   "date": "2026-12-15",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "Politica sociale Inadempimento di uno Stato: collocando un numero sproporzionato di bambini rom in scuole o classi speciali per bambini con disabilità intellettiva, la Slovacchia ha violato in modo sistematico e continuato il diritto dell’Unione Commissione/Slovacchia (Discriminazione etnica nell'istruzione)",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "ade-icazione5ef0cfcdebae20ffccba80ad72fa74e2",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Accertamento delle medie dei cambi delle valute estere relative al mese di novembre 2026 (provvedimento)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506760/Provvedimento+cambi+valute+estere+novembre+2026+-+Per+pubblicazione/5ef0cfcd-ebae-20ff-ccba-80ad72fa74e2",
+   "date": "2026-12-15",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "ade-rategovitportaleprovvedimentodel14122026",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Modifiche al Provvedimento del Direttore dell’Agenzia delle entrate n. 39069 del 9 febbraio 2021, recante comunicazione all’Anagrafe tributaria dei dati relativi alle spese per la frequenza scolastica, ai sensi dell’articolo 1 del decreto…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/provvedimento-del-14/12/2026",
+   "date": "2026-12-15",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "ade-contoIvac298eea994f44a37b9371f62cf76bffc",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Modalità di riversamento all’Erario dell’acconto dell’imposta sul valore aggiunto del mese di dicembre 2026 (provvedimento)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10556222/AGEDC001_427045_2026_3103.pdf+Provvedimento+del+14+dicembre+2026+-+Acconto+Iva/c298eea9-94f4-4a37-b937-1f62cf76bffc",
+   "date": "2026-12-15",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
   {
    "id": "gu-26G00247",
    "source": "gu-sg",

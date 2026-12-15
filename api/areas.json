@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-14T19:42:24.888Z",
+ "updatedAt": "2026-12-15T15:30:19.944Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 42,
+   "count": 45,
    "url": "api/penale.json"
   },
   {
    "id": "civile",
    "label": "Civile",
-   "count": 23,
+   "count": 24,
    "url": "api/civile.json"
   },
   {
@@ -82,7 +82,7 @@
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 61,
+   "count": 65,
    "url": "api/tributario.json"
   },
   {
@@ -106,7 +106,7 @@
   {
    "id": "ue",
    "label": "Diritto UE",
-   "count": 21,
+   "count": 23,
    "url": "api/ue.json"
   },
   {
