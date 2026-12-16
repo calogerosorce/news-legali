@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-16T08:43:06.606Z",
+ "updatedAt": "2026-12-16T19:31:33.248Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 45,
+   "count": 49,
    "url": "api/penale.json"
   },
   {
    "id": "civile",
    "label": "Civile",
-   "count": 24,
+   "count": 25,
    "url": "api/civile.json"
   },
   {
@@ -34,7 +34,7 @@
   {
    "id": "infortunistica",
    "label": "Circolazione stradale e infortuni",
-   "count": 3,
+   "count": 4,
    "url": "api/infortunistica.json"
   },
   {
@@ -52,7 +52,7 @@
   {
    "id": "crisi",
    "label": "Crisi d'impresa e sovraindebitamento",
-   "count": 1,
+   "count": 2,
    "url": "api/crisi.json"
   },
   {
@@ -76,13 +76,13 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 33,
+   "count": 36,
    "url": "api/lavoro.json"
   },
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 65,
+   "count": 67,
    "url": "api/tributario.json"
   },
   {
@@ -100,19 +100,19 @@
   {
    "id": "professione",
    "label": "Professione forense e giustizia",
-   "count": 11,
+   "count": 12,
    "url": "api/professione.json"
   },
   {
    "id": "ue",
    "label": "Diritto UE",
-   "count": 24,
+   "count": 25,
    "url": "api/ue.json"
   },
   {
    "id": "generale",
    "label": "Generale",
-   "count": 28,
+   "count": 30,
    "url": "api/generale.json"
   }
  ]
