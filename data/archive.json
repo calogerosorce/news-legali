@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-15T15:30:19.944Z",
+ "updatedAt": "2026-12-16T08:43:06.606Z",
  "items": [
+  {
+   "id": "gu-26G00248",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio.",
+   "subtitle": "Legge 14 dicembre 2026, n. 230 — G.U. Serie Generale n. 291 del 15-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/SG",
+   "date": "2026-12-15",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 14 dicembre 2026, n. 230 Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio.",
+   "_fa": [],
+   "firstSeen": "2026-12-16T08:43:06.606Z"
+  },
+  {
+   "id": "gu-26G00251",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto legislativo",
+   "title": "Disciplina in materia di funzioni, compiti e rapporto di impiego del personale del Corpo nazionale dei vigili del fuoco.",
+   "subtitle": "Decreto legislativo 15 dicembre 2026, n. 231 — G.U. Serie Generale n. 291 del 15-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00251/SG",
+   "date": "2026-12-15",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO LEGISLATIVO 15 dicembre 2026, n. 231 Disciplina in materia di funzioni, compiti e rapporto di impiego del personale del Corpo nazionale dei vigili del fuoco.",
+   "_fa": [],
+   "firstSeen": "2026-12-16T08:43:06.606Z"
+  },
   {
    "id": "cass-SZP54239",
    "source": "cass-pen",
@@ -81,6 +117,26 @@
     "civile"
    ],
    "firstSeen": "2026-12-15T15:30:19.944Z"
+  },
+  {
+   "id": "curia-1000091061",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Sentenza Corte UE",
+   "title": "Aiuti di Stato: la Corte di giustizia annulla la decisione della Commissione che qualifica come aiuto di Stato i finanziamenti concessi dalla Danimarca per la costruzione e la gestione di un tunnel sotto il Mar Baltico che collega la Danimarca alla Germania",
+   "subtitle": "Danimarca/Commissione (Stretto del Fehmarn Belt) — Aiuti di Stato",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000091047",
+   "date": "2026-12-15",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "Aiuti di Stato Aiuti di Stato: la Corte di giustizia annulla la decisione della Commissione che qualifica come aiuto di Stato i finanziamenti concessi dalla Danimarca per la costruzione e la gestione di un tunnel sotto il Mar Baltico che collega la Danimarca alla Germania Danimarca/Commissione (Stretto del Fehmarn Belt)",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-16T08:43:06.606Z"
   },
   {
    "id": "curia-1000090898",
