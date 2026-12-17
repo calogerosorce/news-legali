@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T01:50:13.678Z",
+ "updatedAt": "2026-12-17T10:09:28.596Z",
  "areas": [
   {
    "id": "penale",
@@ -10,7 +10,7 @@
   {
    "id": "civile",
    "label": "Civile",
-   "count": 25,
+   "count": 26,
    "url": "api/civile.json"
   },
   {
@@ -76,13 +76,13 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 36,
+   "count": 37,
    "url": "api/lavoro.json"
   },
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 67,
+   "count": 68,
    "url": "api/tributario.json"
   },
   {
@@ -106,7 +106,7 @@
   {
    "id": "ue",
    "label": "Diritto UE",
-   "count": 25,
+   "count": 31,
    "url": "api/ue.json"
   },
   {

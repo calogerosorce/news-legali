@@ -1,6 +1,129 @@
 {
- "updatedAt": "2026-12-17T01:50:13.678Z",
+ "updatedAt": "2026-12-17T10:09:28.596Z",
  "items": [
+  {
+   "id": "curia-1000091329",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Conclusioni Avv. gen. UE",
+   "title": "Brexit e marchi dell’Unione: secondo l’avvocato generale Spielmann, il carattere distintivo accresciuto di un marchio acquisito mediante l’uso nel Regno Unito non può più essere invocato in un procedimento di dichiarazione di nullità qualora l’EUIPO si…",
+   "subtitle": "Shopify / EUIPO — Proprietà intellettuale",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000091314",
+   "date": "2026-12-17",
+   "areas": [
+    "ue",
+    "civile"
+   ],
+   "weight": 1,
+   "_ct": "Proprietà intellettuale Brexit e marchi dell’Unione: secondo l’  Spielmann, il carattere distintivo accresciuto di un marchio acquisito mediante l’uso nel Regno Unito non può più essere invocato in un procedimento di dichiarazione di nullità qualora l’EUIPO si pronunci dopo la fine del periodo di transizione Shopify / EUIPO",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-17T10:09:28.596Z"
+  },
+  {
+   "id": "curia-1000091330",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Conclusioni Avv. gen. UE",
+   "title": "Secondo l’avvocata generale Ćapeta, la competenza della Corte ai sensi della giurisprudenza Dzodzi sussiste solo qualora uno Stato membro faccia rientrare volontariamente una fattispecie interna nell’intero contesto normativo dell’Unione, compresa la Carta…",
+   "subtitle": "Consulting Finanse J & M Kresa — Libera prestazione dei servizi",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000091315",
+   "date": "2026-12-17",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "Libera prestazione dei servizi Secondo l’  Ćapeta, la competenza della Corte ai sensi della giurisprudenza Dzodzi sussiste solo qualora uno Stato membro faccia rientrare volontariamente una fattispecie interna nell’intero contesto normativo dell’Unione, compresa la Carta dei diritti fondamentali dell’Unione europea Consulting Finanse J & M Kresa",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-17T10:09:28.596Z"
+  },
+  {
+   "id": "curia-1000091304",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Conclusioni Avv. gen. UE",
+   "title": "Secondo l’avvocata generale Laulhé Shaelou, gli Stati membri devono agevolare la prosecuzione del soggiorno dei componenti della famiglia allargata dei cittadini mobili dell’Unione che diventino autenticamente a carico durante il loro soggiorno in tale Stato…",
+   "subtitle": "Commissione/Regno Unito (Componenti della famiglia allargata) — Libera circolazione delle persone",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000091299",
+   "date": "2026-12-17",
+   "areas": [
+    "ue",
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "Libera circolazione delle persone Secondo l’  Laulhé Shaelou, gli Stati membri devono agevolare la prosecuzione del soggiorno dei componenti della famiglia allargata dei cittadini mobili dell’Unione che diventino autenticamente a carico durante il loro soggiorno in tale Stato e garantire loro il diritto al lavoro Commissione/Regno Unito (Componenti della famiglia allargata)",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-17T10:09:28.596Z"
+  },
+  {
+   "id": "curia-1000091289",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Sentenza Corte UE",
+   "title": "Guerra in Ucraina: la Corte di giustizia annulla le sentenze del Tribunale relative alle misure restrittive a carico di Petr Aven e Mikhail Fridman",
+   "subtitle": "C-440/24 P Lettonia/Aven e C-441/24 P Lettonia/Fridman — Politica estera e sicurezza comune",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000091283",
+   "date": "2026-12-17",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "Politica estera e sicurezza comune Guerra in Ucraina: la Corte di giustizia annulla le sentenze del   relative alle misure restrittive a carico di Petr Aven e Mikhail Fridman C-440/24 P Lettonia/Aven e C-441/24 P Lettonia/Fridman",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-17T10:09:28.596Z"
+  },
+  {
+   "id": "curia-1000091277",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Sentenza Corte UE",
+   "title": "Aiuti di Stato nel contesto della pandemia di Covid-19: la Corte respinge l'impugnazione della Ryanair avverso la sentenza del Tribunale che conferma l'approvazione, da parte della Commissione, di un aiuto per il salvataggio a favore della TAP",
+   "subtitle": "Ryanair/Commissione (Prestito di salvataggio alla TAP) — Aiuti di Stato",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000091267",
+   "date": "2026-12-17",
+   "areas": [
+    "ue"
+   ],
+   "weight": 1,
+   "_ct": "Aiuti di Stato Aiuti di Stato nel contesto della pandemia di Covid-19: la Corte respinge l'impugnazione della Ryanair avverso la sentenza del   che conferma l'approvazione, da parte della Commissione, di un aiuto per il salvataggio a favore della TAP Ryanair/Commissione (Prestito di salvataggio alla TAP)",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-17T10:09:28.596Z"
+  },
+  {
+   "id": "curia-1000091278",
+   "source": "curia",
+   "sourceLabel": "Corte di giustizia dell'Unione europea",
+   "kind": "Sentenza Corte UE",
+   "title": "IVA: l’estinzione delle controversie tributarie in corso a condizioni vantaggiose per taluni contribuenti, prevista dalla normativa italiana, viola il diritto dell’Unione",
+   "subtitle": "Isolanti Group — Fiscalità",
+   "summary": "",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000091268",
+   "date": "2026-12-17",
+   "areas": [
+    "ue",
+    "tributario"
+   ],
+   "weight": 1,
+   "_ct": "Fiscalità IVA: l’estinzione delle controversie tributarie in corso a condizioni vantaggiose per taluni contribuenti, prevista dalla normativa italiana, viola il diritto dell’Unione Isolanti Group",
+   "_fa": [
+    "ue"
+   ],
+   "firstSeen": "2026-12-17T10:09:28.596Z"
+  },
   {
    "id": "gu-T-260212",
    "source": "gu-s1",
