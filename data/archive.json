@@ -1,6 +1,60 @@
 {
- "updatedAt": "2026-12-17T10:09:28.596Z",
+ "updatedAt": "2026-12-17T17:58:23.654Z",
  "items": [
+  {
+   "id": "gu-26G00250",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto del presidente della repubblica",
+   "title": "Esecuzione dell'Intesa fra il Ministero dell'interno e la Conferenza episcopale italiana per la nomina di un sacerdote a supporto del coordinamento dei sacerdoti che, a vario titolo, si dedicano all'assistenza…",
+   "subtitle": "Decreto del presidente della repubblica 16 luglio 2026, n. 233 — G.U. Serie Generale n. 293 del 17-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26G00250/SG",
+   "date": "2026-12-17",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO DEL PRESIDENTE DELLA REPUBBLICA 16 luglio 2026, n. 233 Esecuzione dell'Intesa fra il Ministero dell'interno e la Conferenza episcopale italiana per la nomina di un sacerdote a supporto del coordinamento dei sacerdoti che, a vario titolo, si dedicano all'assistenza spirituale dei fedeli cattolici in servizio presso i Comandi dei vigili del fuoco.",
+   "_fa": [],
+   "firstSeen": "2026-12-17T17:58:23.654Z"
+  },
+  {
+   "id": "gu-26A06519",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Approvazione della delibera n. 72 adottata dal consiglio di amministrazione della Cassa nazionale del notariato, in data 21 maggio 2026.",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - comunicato — G.U. Serie Generale n. 293 del 17-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06519/SG",
+   "date": "2026-12-17",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI COMUNICATO Approvazione della delibera n. 72 adottata dal consiglio di amministrazione della Cassa nazionale del notariato, in data 21 maggio 2026.",
+   "_fa": [],
+   "firstSeen": "2026-12-17T17:58:23.654Z"
+  },
+  {
+   "id": "gu-26A06520",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Approvazione della delibera n. 160/2026 adottata dal consiglio di amministrazione della Cassa italiana di previdenza ed assistenza dei geometri liberi professionisti, in data 16 settembre 2026.",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - comunicato — G.U. Serie Generale n. 293 del 17-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/17/26A06520/SG",
+   "date": "2026-12-17",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI COMUNICATO Approvazione della delibera n. 160/2026 adottata dal consiglio di amministrazione della Cassa italiana di previdenza ed assistenza dei geometri liberi professionisti, in data 16 settembre 2026.",
+   "_fa": [],
+   "firstSeen": "2026-12-17T17:58:23.654Z"
+  },
   {
    "id": "curia-1000091329",
    "source": "curia",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T10:09:28.596Z",
+ "updatedAt": "2026-12-17T17:58:23.654Z",
  "areas": [
   {
    "id": "penale",
@@ -76,7 +76,7 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 37,
+   "count": 39,
    "url": "api/lavoro.json"
   },
   {
@@ -112,7 +112,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 30,
+   "count": 31,
    "url": "api/generale.json"
   }
  ]
