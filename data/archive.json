@@ -1,6 +1,70 @@
 {
- "updatedAt": "2026-12-18T05:39:16.374Z",
+ "updatedAt": "2026-12-18T13:03:27.871Z",
  "items": [
+  {
+   "id": "ade-n2522026d9f4ec7b87ddf89f38b1b7a97b5f7b2f",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Consolidato fiscale – Utilizzo in compensazione eccedenze IRES pregresse – Adempimenti fiscali – Articolo 17 del decreto legislativo n. 241 del 1997 (risposta n. 252)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+252_2026/d9f4ec7b-87dd-f89f-38b1-b7a97b5f7b2f",
+   "date": "2026-12-18",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-18T13:03:27.871Z"
+  },
+  {
+   "id": "ade-n25120263da36d0ac9d5d46b5e04c21c8ec80386",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Dichiarazione integrativa ''a favore'' ex articolo 8, comma 6–bis, del decreto del Presidente della Repubblica 22 luglio 1998, n. 322, per vendite effettuate a mezzo di interfacce elettroniche (risposta n. 251)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+251_2026/3da36d0a-c9d5-d46b-5e04-c21c8ec80386",
+   "date": "2026-12-18",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-18T13:03:27.871Z"
+  },
+  {
+   "id": "ade-n250202650a465ec7eaa8063f6acb109021eb232",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Società italiana con stabile organizzazione e identificativi IVA in altri Stati UE – Inapplicabilità del beneficio della riduzione dei termini di decadenza per l'accertamento ex articolo 3 del decreto legislativo 5 agosto 2015, n. 127…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+250_2026/50a465ec-7eaa-8063-f6ac-b109021eb232",
+   "date": "2026-12-18",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-18T13:03:27.871Z"
+  },
+  {
+   "id": "ade-n24920261214b894045d2c2f6e81fee86378cb9b",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Differente applicazione dell'imposta di registro in ragione della soggettività IVA del locatore; modifica soggettiva della parte locatrice del contratto di locazione in corso di annualità; articolo 5, comma 1, della Tariffa, Parte prima…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+249_2026/1214b894-045d-2c2f-6e81-fee86378cb9b",
+   "date": "2026-12-18",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-18T13:03:27.871Z"
+  },
   {
    "id": "gu-26G00250",
    "source": "gu-sg",
