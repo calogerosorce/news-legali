@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-22T02:45:06.426Z",
+ "updatedAt": "2026-12-22T10:31:14.713Z",
  "items": [
+  {
+   "id": "cass-SZP54353",
+   "source": "cass-pen",
+   "sourceLabel": "Corte di Cassazione",
+   "kind": "Sentenza Cass. pen.",
+   "title": "Estratto contumaciale - Mancato rinvenimento della relata - Dichiarazione dell’ufficiale giudiziario di avvenuta notifica - Sufficienza - Esclusione - Attestazione di irrevocabilità del cancelliere - Rilevanza - Ragioni.",
+   "subtitle": "Terza sezione penale — Sentenza n. 44085 ud. 12/11/2026 - deposito del 15/12/2026",
+   "summary": "Notificazioni",
+   "url": "https://www.cortedicassazione.it/it/penale_dettaglio.page?contentId=SZP54353",
+   "date": "2026-12-22",
+   "areas": [
+    "penale"
+   ],
+   "weight": 2,
+   "_ct": "Notificazioni Estratto contumaciale - Mancato rinvenimento della relata - Dichiarazione dell’ufficiale giudiziario di avvenuta notifica - Sufficienza - Esclusione - Attestazione di irrevocabilità del cancelliere - Rilevanza - Ragioni.",
+   "_fa": [
+    "penale"
+   ],
+   "firstSeen": "2026-12-22T10:31:14.713Z"
+  },
+  {
+   "id": "ade-n25720264f74437dee4418ab30d42c499b1a1031",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Imposta sulle successioni e donazioni. Inapplicabilità dell'esenzione al trasferimento delle quote sociali di controllo di società di capitali e di quote di società di persone che affittano l'unica azienda detenuta ad altra società…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+257_2026/4f74437d-ee44-18ab-30d4-2c499b1a1031",
+   "date": "2026-12-22",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-22T10:31:14.713Z"
+  },
+  {
+   "id": "ade-vitportaleprovvedimentodel22dicembre2026",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Disposizioni attuative dell’articolo 4-bis del decreto legislativo 31 ottobre 1990, n. 346, per la tassazione anticipata dei beni e diritti conferiti per atto inter vivos nei trust e negli altri vincoli di destinazione (provvedimento)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/provvedimento-del-22-dicembre-2026",
+   "date": "2026-12-22",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-22T10:31:14.713Z"
+  },
   {
    "id": "gu-26G00252",
    "source": "gu-sg",
