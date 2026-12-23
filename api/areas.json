@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-23T10:29:46.908Z",
+ "updatedAt": "2026-12-23T19:10:15.365Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 50,
+   "count": 52,
    "url": "api/penale.json"
   },
   {
    "id": "civile",
    "label": "Civile",
-   "count": 29,
+   "count": 30,
    "url": "api/civile.json"
   },
   {
@@ -40,7 +40,7 @@
   {
    "id": "sanitaria",
    "label": "Responsabilità medica",
-   "count": 0,
+   "count": 1,
    "url": "api/sanitaria.json"
   },
   {
@@ -70,25 +70,25 @@
   {
    "id": "famiglia",
    "label": "Famiglia e minori",
-   "count": 5,
+   "count": 6,
    "url": "api/famiglia.json"
   },
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 39,
+   "count": 40,
    "url": "api/lavoro.json"
   },
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 78,
+   "count": 82,
    "url": "api/tributario.json"
   },
   {
    "id": "amministrativo",
    "label": "Amministrativo",
-   "count": 34,
+   "count": 35,
    "url": "api/amministrativo.json"
   },
   {
@@ -112,7 +112,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 33,
+   "count": 35,
    "url": "api/generale.json"
   }
  ]
