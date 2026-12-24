@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24T10:42:39.422Z",
- "totalItems": 282,
+ "updatedAt": "2026-12-24T18:58:56.301Z",
+ "totalItems": 283,
  "ai": {
   "enabled": false,
   "done": 0
@@ -13,8 +13,8 @@
    "lastOk": "2026-12-24T10:42:39.422Z",
    "lastCount": 2,
    "lastAdded": 0,
-   "lastError": null,
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastError": "https://www.gazzettaufficiale.it/rss/SG -> fetch failed",
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   },
   {
    "id": "gu-s1",
@@ -23,58 +23,58 @@
    "lastOk": "2026-12-24T10:42:39.422Z",
    "lastCount": 13,
    "lastAdded": 0,
-   "lastError": null,
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastError": "https://www.gazzettaufficiale.it/rss/S1 -> fetch failed",
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   },
   {
    "id": "cass-pen",
    "label": "Cassazione penale",
    "url": "https://www.cortedicassazione.it/it/giurisprudenza_penale.page",
-   "lastOk": "2026-12-24T10:42:39.422Z",
+   "lastOk": "2026-12-24T18:58:56.301Z",
    "lastCount": 15,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   },
   {
    "id": "cass-civ",
    "label": "Cassazione civile",
    "url": "https://www.cortedicassazione.it/it/giurisprudenza_civile.page",
-   "lastOk": "2026-12-24T10:42:39.422Z",
+   "lastOk": "2026-12-24T18:58:56.301Z",
    "lastCount": 15,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   },
   {
    "id": "curia",
    "label": "Corte di giustizia UE",
    "url": "https://curia.europa.eu/site/rss.jsp?lang=it&secondLang=en",
-   "lastOk": "2026-12-24T10:42:39.422Z",
+   "lastOk": "2026-12-24T18:58:56.301Z",
    "lastCount": 10,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   },
   {
    "id": "ade",
    "label": "Agenzia delle Entrate",
    "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=0753fcb1-1a42-4f8c-f40d-02793c6aefb4",
-   "lastOk": "2026-12-24T10:42:39.422Z",
+   "lastOk": "2026-12-24T18:58:56.301Z",
    "lastCount": 20,
-   "lastAdded": 0,
+   "lastAdded": 1,
    "lastError": null,
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   },
   {
    "id": "abf",
    "label": "Arbitro Bancario Finanziario",
    "url": "https://www.arbitrobancariofinanziario.it/footer/rss/index.html",
-   "lastOk": "2026-12-24T10:42:39.422Z",
+   "lastOk": "2026-12-24T18:58:56.301Z",
    "lastCount": 4,
    "lastAdded": 0,
    "lastError": null,
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   },
   {
    "id": "ga",
@@ -84,7 +84,7 @@
    "lastCount": 0,
    "lastAdded": 0,
    "lastError": "https://www.giustizia-amministrativa.it/archivio-in-evidenza-ufficio-massimario -> HTTP 403",
-   "lastAttempt": "2026-12-24T10:42:39.422Z"
+   "lastAttempt": "2026-12-24T18:58:56.301Z"
   }
  ]
 }

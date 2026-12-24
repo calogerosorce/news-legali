@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-24T10:42:39.422Z",
+ "updatedAt": "2026-12-24T18:58:56.301Z",
  "items": [
+  {
+   "id": "ade-76232026fa10d084b9b34a414127a09f8be07c09",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Disposizioni di attuazione dell’articolo 16 del decreto legislativo 10 dicembre 2025, n. 194, concernenti le modalità di trasmissione all’Agenzia delle entrate dell'elenco dei prestatori di servizi per le cripto-attività autorizzati ai…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506762/Provvedimento_447623_2026/fa10d084-b9b3-4a41-4127-a09f8be07c09",
+   "date": "2026-12-24",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-24T18:58:56.301Z"
+  },
   {
    "id": "gu-T-260218",
    "source": "gu-s1",
