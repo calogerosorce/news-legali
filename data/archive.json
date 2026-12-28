@@ -1,6 +1,60 @@
 {
- "updatedAt": "2026-12-28T11:56:08.357Z",
+ "updatedAt": "2026-12-28T22:46:00.237Z",
  "items": [
+  {
+   "id": "gu-26G00258",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC).",
+   "subtitle": "Legge 28 dicembre 2026, n. 236 — G.U. Serie Generale n. 300 del 28-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/SG",
+   "date": "2026-12-28",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 28 dicembre 2026, n. 236 Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC).",
+   "_fa": [],
+   "firstSeen": "2026-12-28T22:46:00.237Z"
+  },
+  {
+   "id": "gu-26A06714",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Approvazione della delibera adottata dal consiglio di amministrazione dell'Ente di previdenza ed assistenza pluricategoriale in data 29 ottobre 2026.",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - comunicato — G.U. Serie Generale n. 300 del 28-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06714/SG",
+   "date": "2026-12-28",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI COMUNICATO Approvazione della delibera adottata dal consiglio di amministrazione dell'Ente di previdenza ed assistenza pluricategoriale in data 29 ottobre 2026.",
+   "_fa": [],
+   "firstSeen": "2026-12-28T22:46:00.237Z"
+  },
+  {
+   "id": "gu-26A06715",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Comunicato",
+   "title": "Determinazione della riduzione dei contributi previdenziali ed assistenziali in favore dei datori di lavoro del settore edile, per l'anno 2026.",
+   "subtitle": "Ministero del lavoro e delle politiche sociali - comunicato — G.U. Serie Generale n. 300 del 28-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06715/SG",
+   "date": "2026-12-28",
+   "areas": [
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI COMUNICATO Determinazione della riduzione dei contributi previdenziali ed assistenziali in favore dei datori di lavoro del settore edile, per l'anno 2026.",
+   "_fa": [],
+   "firstSeen": "2026-12-28T22:46:00.237Z"
+  },
   {
    "id": "ade-76232026fa10d084b9b34a414127a09f8be07c09",
    "source": "ade",
