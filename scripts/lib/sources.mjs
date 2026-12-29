@@ -563,6 +563,9 @@ export const giustiziaAmministrativa = {
   id: 'ga',
   label: 'Giustizia amministrativa',
   url: 'https://www.giustizia-amministrativa.it/archivio-in-evidenza-ufficio-massimario',
+  // Il sito a volte blocca (HTTP 403) le richieste dai server di GitHub: se è fermo
+  // non fa fallire il workflow, le notizie già raccolte restano e si riprova a ogni giro.
+  optional: true,
   async fetch() {
     return parseGiustiziaAmministrativa(await fetchText(this.url));
   },

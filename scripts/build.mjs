@@ -235,7 +235,12 @@ async function main() {
   // I JSON vengono comunque scritti (e committati dal workflow) prima di uscire.
   if (!offline) {
     const staleLimit = Date.now() - STALE_HOURS * 3600000;
-    const stale = Object.entries(state).filter(([, s]) => s.lastError && (!s.lastOk || Date.parse(s.lastOk) < staleLimit));
+    const optional = new Set(SOURCES.filter((s) => s.optional).map((s) => s.id));
+    const ferme = Object.entries(state).filter(([, s]) => s.lastError && (!s.lastOk || Date.parse(s.lastOk) < staleLimit));
+    for (const [id, s] of ferme.filter(([id]) => optional.has(id))) {
+      log(`Avviso: fonte facoltativa ferma da oltre ${STALE_HOURS}h: ${id} (${s.lastError})`);
+    }
+    const stale = ferme.filter(([id]) => !optional.has(id));
     if (stale.length) {
       console.error(`ATTENZIONE: fonti ferme da oltre ${STALE_HOURS}h: ${stale.map(([id, s]) => `${id} (${s.lastError})`).join('; ')}`);
       process.exitCode = 2;
