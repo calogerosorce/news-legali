@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:47:53.840Z",
+ "updatedAt": "2026-12-30T06:53:18.589Z",
  "areas": [
   {
    "id": "penale",
@@ -112,7 +112,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 36,
+   "count": 38,
    "url": "api/generale.json"
   }
  ]
