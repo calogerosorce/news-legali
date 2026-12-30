@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-30T17:10:12.098Z",
+ "updatedAt": "2026-12-30T23:49:01.878Z",
  "areas": [
   {
    "id": "penale",
    "label": "Penale",
-   "count": 52,
+   "count": 55,
    "url": "api/penale.json"
   },
   {
    "id": "civile",
    "label": "Civile",
-   "count": 30,
+   "count": 31,
    "url": "api/civile.json"
   },
   {
    "id": "bancario",
    "label": "Bancario e finanziario",
-   "count": 6,
+   "count": 7,
    "url": "api/bancario.json"
   },
   {
@@ -34,7 +34,7 @@
   {
    "id": "infortunistica",
    "label": "Circolazione stradale e infortuni",
-   "count": 4,
+   "count": 5,
    "url": "api/infortunistica.json"
   },
   {
@@ -58,7 +58,7 @@
   {
    "id": "immobili",
    "label": "Proprietà, immobili e mediazione",
-   "count": 4,
+   "count": 5,
    "url": "api/immobili.json"
   },
   {
@@ -76,19 +76,19 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 42,
+   "count": 44,
    "url": "api/lavoro.json"
   },
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 93,
+   "count": 95,
    "url": "api/tributario.json"
   },
   {
    "id": "amministrativo",
    "label": "Amministrativo",
-   "count": 35,
+   "count": 36,
    "url": "api/amministrativo.json"
   },
   {
@@ -112,7 +112,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 38,
+   "count": 42,
    "url": "api/generale.json"
   }
  ]

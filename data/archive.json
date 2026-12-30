@@ -1,6 +1,243 @@
 {
- "updatedAt": "2026-12-30T17:10:12.098Z",
+ "updatedAt": "2026-12-30T23:49:01.878Z",
  "items": [
+  {
+   "id": "gu-26G00260",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Istituzione del Registro nazionale degli orfani per crimini domestici.",
+   "subtitle": "Legge 28 dicembre 2026, n. 240 — G.U. Serie Generale n. 302 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00260/SG",
+   "date": "2026-12-30",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 28 dicembre 2026, n. 240 Istituzione del Registro nazionale degli orfani per crimini domestici.",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-26G00257",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonchè ulteriori disposizioni urgenti di protezione civile.",
+   "subtitle": "Legge 29 dicembre 2026, n. 241 — G.U. Serie Generale n. 302 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00257/SG",
+   "date": "2026-12-30",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 29 dicembre 2026, n. 241 Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonchè ulteriori disposizioni urgenti di protezione civile.",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-26G00256",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto legislativo",
+   "title": "Interventi di coordinamento e correttivi di disposizioni emanate in attuazione della delega fiscale.",
+   "subtitle": "Decreto legislativo 28 dicembre 2026, n. 243 — G.U. Serie Generale n. 302 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00256/SG",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO LEGISLATIVO 28 dicembre 2026, n. 243 Interventi di coordinamento e correttivi di disposizioni emanate in attuazione della delega fiscale.",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-26G00262",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Legge",
+   "title": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029.",
+   "subtitle": "Legge 30 dicembre 2026, n. 242 — G.U. Serie Generale n. 302 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/SG",
+   "date": "2026-12-30",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " LEGGE 30 dicembre 2026, n. 242 Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029.",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260225",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Militari - Ordinamento militare - Sospensione dall'impiego a seguito di condanna penale - Obbligatorietà della sospensione anche laddove sia applicata la misura alternativa dell'affidamento in prova al servizio sociale - Possibilità, per…",
+   "subtitle": "Sentenza n. 225 16 novembre - 24 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260225",
+   "date": "2026-12-30",
+   "areas": [
+    "penale"
+   ],
+   "weight": 3,
+   "_ct": "n. 225 SENTENZA 16 novembre - 24 dicembre 2026 Militari - Ordinamento militare - Sospensione dall'impiego a seguito di condanna penale - Obbligatorietà della sospensione anche laddove sia applicata la misura alternativa dell'affidamento in prova al servizio sociale - Possibilità, per l'amministrazione militare, di valutare la compatibilità in concreto della misura alternativa indicata con la prosecuzione dell'impiego stesso - Omessa previsio…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260226",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Lavoro - Igiene e sicurezza sul lavoro - Sistema di qualificazione delle imprese e dei lavoratori autonomi operanti nei cantieri temporanei o mobili (patente a crediti) - Decurtazione dei crediti e relativa modalità di recupero…",
+   "subtitle": "Sentenza n. 226 20 ottobre - 24 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260226",
+   "date": "2026-12-30",
+   "areas": [
+    "infortunistica",
+    "lavoro"
+   ],
+   "weight": 3,
+   "_ct": "n. 226 SENTENZA 20 ottobre - 24 dicembre 2026 Lavoro - Igiene e sicurezza sul lavoro - Sistema di qualificazione delle imprese e dei lavoratori autonomi operanti nei cantieri temporanei o mobili (patente a crediti) - Decurtazione dei crediti e relativa modalità di recupero - Previsione che ne attribuisce l'esercizio a una commissione territoriale, composta dai rappresentanti dell'Ispettorato nazionale del lavoro (INL) e dell'Istituto nazionale per…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260227",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Locazione - Infrastrutture di reti di comunicazione elettronica a uso pubblico - Locazione, o concessione a diverso titolo, reale o personale, di beni immobili o di una loro porzione, ai fini di installazione ed esercizio delle predette…",
+   "subtitle": "Sentenza n. 227 3 novembre - 24 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260227",
+   "date": "2026-12-30",
+   "areas": [
+    "civile",
+    "immobili"
+   ],
+   "weight": 3,
+   "_ct": "n. 227 SENTENZA 3 novembre - 24 dicembre 2026 Locazione - Infrastrutture di reti di comunicazione elettronica a uso pubblico - Locazione, o concessione a diverso titolo, reale o personale, di beni immobili o di una loro porzione, ai fini di installazione ed esercizio delle predette reti - Successivo trasferimento a titolo oneroso del bene locato - Riconoscimento all'operatore di rete del diritto di prelazione e del diritto di riscatto, anche…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260228",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Processo penale - Dibattimento - Procedimento davanti al giudice di pace - Mutamento del giudice nel corso del dibattimento - Effetti - Rinnovazione dell'esame testimoniale - Asserito automatismo, stante la sistematica assenza di…",
+   "subtitle": "Sentenza n. 228 16 novembre - 24 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260228",
+   "date": "2026-12-30",
+   "areas": [
+    "penale"
+   ],
+   "weight": 3,
+   "_ct": "n. 228 SENTENZA 16 novembre - 24 dicembre 2026 Processo penale - Dibattimento - Procedimento davanti al giudice di pace - Mutamento del giudice nel corso del dibattimento - Effetti - Rinnovazione dell'esame testimoniale - Asserito automatismo, stante la sistematica assenza di videoregistrazione - Denunciata irragionevolezza, disparità di trattamento, violazione dei principi del giusto processo, della ragionevole durata del processo e del buon anda…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260229",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Ordinanza Corte cost.",
+   "title": "Ferrovie - Servizi con finalità turistiche - Norme della Regione autonoma Sardegna - Disciplina degli organi della Fondazione Trenino verde storico della Sardegna, costituita dall'Azienda regionale sarda trasporti (ARST) - Disciplina degli…",
+   "subtitle": "Ordinanza n. 229 3 novembre - 24 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260229",
+   "date": "2026-12-30",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": "n. 229 ORDINANZA 3 novembre - 24 dicembre 2026 Ferrovie - Servizi con finalità turistiche - Norme della Regione autonoma Sardegna - Disciplina degli organi della Fondazione Trenino verde storico della Sardegna, costituita dall'Azienda regionale sarda trasporti (ARST) - Disciplina degli organi della Fondazione - Ricorso del Governo - Lamentata violazione della competenza legislativa esclusiva dello Stato nella materia dell'ordinamento…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260230",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Edilizia e urbanistica - Interventi edilizi - Norme della Regione Marche - Modifiche al Piano casa del 2009 - Termine entro cui presentare le relative domande o i relativi strumenti urbanistici di iniziativa privata - Posticipazione…",
+   "subtitle": "Sentenza n. 230 17 novembre - 28 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260230",
+   "date": "2026-12-30",
+   "areas": [
+    "amministrativo"
+   ],
+   "weight": 3,
+   "_ct": "n. 230 SENTENZA 17 novembre - 28 dicembre 2026 Edilizia e urbanistica - Interventi edilizi - Norme della Regione Marche - Modifiche al Piano casa del 2009 - Termine entro cui presentare le relative domande o i relativi strumenti urbanistici di iniziativa privata - Posticipazione, rispetto al termine del 31 dicembre 2022, prima al 31 dicembre 2024 e successivamente al 31 dicembre 2023 - Violazione dei principi fondamentali in materia di governo del t…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260231",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Misure di sicurezza - Libertà vigilata - Trasgressioni reiterate degli obblighi imposti - Possibilità, per il magistrato di sorveglianza, di sostituirla con la misura, più restrittiva, dell'assegnazione a una casa di lavoro - Denunciata…",
+   "subtitle": "Sentenza n. 231 19 ottobre - 28 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260231",
+   "date": "2026-12-30",
+   "areas": [
+    "penale",
+    "lavoro"
+   ],
+   "weight": 3,
+   "_ct": "n. 231 SENTENZA 19 ottobre - 28 dicembre 2026 Misure di sicurezza - Libertà vigilata - Trasgressioni reiterate degli obblighi imposti - Possibilità, per il magistrato di sorveglianza, di sostituirla con la misura, più restrittiva, dell'assegnazione a una casa di lavoro - Denunciata violazione del diritto, anche convenzionale, alla libertà personale - Non fondatezza della questione. - Codice penale, art. 231, secondo comma. - Costituzion…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-T-260232",
+   "source": "gu-s1",
+   "sourceLabel": "Corte costituzionale",
+   "kind": "Sentenza Corte cost.",
+   "title": "Sanità pubblica - Servizio sanitario nazionale (SSN) - Dispositivi medici - Istituzione del fondo per il governo dei dispositivi medici - Sistema di finanziamento - Delega che impone il versamento da parte delle aziende che producono o…",
+   "subtitle": "Sentenza n. 232 4 novembre - 29 dicembre 2026 — G.U. 1ª Serie Speciale n. 52 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-30&atto.codiceRedazionale=T-260232",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 3,
+   "_ct": "n. 232 SENTENZA 4 novembre - 29 dicembre 2026 Sanità pubblica - Servizio sanitario nazionale (SSN) - Dispositivi medici - Istituzione del fondo per il governo dei dispositivi medici - Sistema di finanziamento - Delega che impone il versamento da parte delle aziende che producono o commercializzano i dispositivi indicati di una quota non superiore allo 0,75% del fatturato, al netto dell'IVA, derivante dalla vendita al SSN dei medesimi dispos…",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
+  {
+   "id": "gu-26A06773",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto ministeriale",
+   "title": "Emissione e corso legale della moneta d'argento da 25 euro dedicata al «Museo della Moneta - Banca d'Italia», in versione proof con elementi colorati, millesimo 2027.",
+   "subtitle": "Ministero dell'economia e delle finanze - decreto 23 dicembre 2026 — G.U. Serie Generale n. 302 del 30-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06773/SG",
+   "date": "2026-12-30",
+   "areas": [
+    "bancario"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DELL'ECONOMIA E DELLE FINANZE DECRETO 23 dicembre 2026 Emissione e corso legale della moneta d'argento da 25 euro dedicata al «Museo della Moneta - Banca d'Italia», in versione proof con elementi colorati, millesimo 2027.",
+   "_fa": [],
+   "firstSeen": "2026-12-30T23:49:01.878Z"
+  },
   {
    "id": "ade-n2692026588577117ebf63b5bc16e8269a736ad6",
    "source": "ade",
