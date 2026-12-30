@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-30T06:53:18.589Z",
+ "updatedAt": "2026-12-30T17:10:12.098Z",
  "items": [
+  {
+   "id": "ade-n2692026588577117ebf63b5bc16e8269a736ad6",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Operazione di conferimento ai sensi dell'articolo 176 del TUIR di una ditta individuale in contabilità semplificata – articolo 66 del TUIR – in una società a responsabilità limitata in contabilità ordinaria. Trattamento fiscale dei crediti…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+269_2026/58857711-7ebf-63b5-bc16-e8269a736ad6",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-30T17:10:12.098Z"
+  },
+  {
+   "id": "ade-mbre20260239dd5f5a0b42439a26b49748c778cd",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Novità",
+   "title": "Attuazione delle disposizioni in materia di rafforzamento del contenuto conoscitivo del cassetto fiscale, ai sensi dell’articolo 23 del decreto legislativo 8 gennaio 2024, n. 1. Disponibilità nell’area riservata della funzione di…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506760/AGEDC001_453494_2026_3103.pdf+Provvedimento+del+30+dicembre+2026/0239dd5f-5a0b-4243-9a26-b49748c778cd",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-30T17:10:12.098Z"
+  },
+  {
+   "id": "ade-n268202652d4f1271174c4757d75140f3e244403",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Consolidato nazionale – errata qualificazione degli interessi passivi da contratto di cash pooling – articolo 96, comma 14, del TUIR (risposta n. 268)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+268_2026/52d4f127-1174-c475-7d75-140f3e244403",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-30T17:10:12.098Z"
+  },
+  {
+   "id": "ade-n2672026052dd1cc979caab31014d0e42f2a0d7b",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Trattamento fiscale degli emolumenti corrisposti ai medici operanti nel settore dell'emergenza sanitaria territoriale – Articolo 49 del Testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+267_2026/052dd1cc-979c-aab3-1014-d0e42f2a0d7b",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-30T17:10:12.098Z"
+  },
+  {
+   "id": "ade-n2662026cc583ce1b677f6d6e66999288775fc0b",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Trattamento fiscale degli emolumenti corrisposti ai medici operanti nei settori di medicina dei servizi territoriali, emergenza sanitaria territoriale, assistenza negli istituti penitenziari – Articolo 49 del Testo unico delle imposte sui…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+266_2026/cc583ce1-b677-f6d6-e669-99288775fc0b",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-30T17:10:12.098Z"
+  },
+  {
+   "id": "ade-n26520267ea63f590ead060b2010de554411a902",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Trattamento fiscale degli emolumenti corrisposti ai medici operanti negli istituti penitenziari – Articolo 49 del Testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917 (TUIR)…",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+265_2026/7ea63f59-0ead-060b-2010-de554411a902",
+   "date": "2026-12-30",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-30T17:10:12.098Z"
+  },
   {
    "id": "gu-26G00259",
    "source": "gu-sg",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:53:18.589Z",
+ "updatedAt": "2026-12-30T17:10:12.098Z",
  "areas": [
   {
    "id": "penale",
@@ -82,7 +82,7 @@
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 87,
+   "count": 93,
    "url": "api/tributario.json"
   },
   {
