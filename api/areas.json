@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T06:54:34.966Z",
+ "updatedAt": "2026-12-31T17:23:00.086Z",
  "areas": [
   {
    "id": "penale",
@@ -16,7 +16,7 @@
   {
    "id": "bancario",
    "label": "Bancario e finanziario",
-   "count": 7,
+   "count": 8,
    "url": "api/bancario.json"
   },
   {
@@ -58,7 +58,7 @@
   {
    "id": "immobili",
    "label": "Proprietà, immobili e mediazione",
-   "count": 5,
+   "count": 6,
    "url": "api/immobili.json"
   },
   {
@@ -76,13 +76,13 @@
   {
    "id": "lavoro",
    "label": "Lavoro e previdenza",
-   "count": 44,
+   "count": 45,
    "url": "api/lavoro.json"
   },
   {
    "id": "tributario",
    "label": "Tributario e fiscale",
-   "count": 95,
+   "count": 96,
    "url": "api/tributario.json"
   },
   {
@@ -112,7 +112,7 @@
   {
    "id": "generale",
    "label": "Generale",
-   "count": 42,
+   "count": 44,
    "url": "api/generale.json"
   }
  ]

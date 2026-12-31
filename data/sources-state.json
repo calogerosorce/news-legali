@@ -2,11 +2,11 @@
  "gu-sg": {
   "label": "Gazzetta Ufficiale",
   "url": "https://www.gazzettaufficiale.it/30giorni/serie_generale",
-  "lastOk": "2026-12-31T06:54:34.966Z",
-  "lastCount": 7,
-  "lastAdded": 0,
+  "lastOk": "2026-12-31T17:23:00.086Z",
+  "lastCount": 9,
+  "lastAdded": 4,
   "lastError": null,
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {
    "issues": [
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-10-28&numeroGazzetta=251&elenco30giorni=true",
@@ -60,18 +60,19 @@
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-24&numeroGazzetta=299&elenco30giorni=true",
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-28&numeroGazzetta=300&elenco30giorni=true",
     "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-29&numeroGazzetta=301&elenco30giorni=true",
-    "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-30&numeroGazzetta=302&elenco30giorni=true"
+    "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-30&numeroGazzetta=302&elenco30giorni=true",
+    "/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-31&numeroGazzetta=303&elenco30giorni=true"
    ]
   }
  },
  "gu-s1": {
   "label": "Corte costituzionale (G.U. 1ª S.S.)",
   "url": "https://www.gazzettaufficiale.it/30giorni/corte_costituzionale",
-  "lastOk": "2026-12-31T06:54:34.966Z",
+  "lastOk": "2026-12-31T17:23:00.086Z",
   "lastCount": 15,
   "lastAdded": 0,
   "lastError": null,
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {
    "issues": [
     "/gazzetta/corte_costituzionale/caricaDettaglio?dataPubblicazioneGazzetta=2026-10-28&numeroGazzetta=43&elenco30giorni=true",
@@ -90,51 +91,51 @@
  "cass-pen": {
   "label": "Cassazione penale",
   "url": "https://www.cortedicassazione.it/it/giurisprudenza_penale.page",
-  "lastOk": "2026-12-31T06:54:34.966Z",
+  "lastOk": "2026-12-31T17:23:00.086Z",
   "lastCount": 15,
   "lastAdded": 0,
   "lastError": null,
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {}
  },
  "cass-civ": {
   "label": "Cassazione civile",
   "url": "https://www.cortedicassazione.it/it/giurisprudenza_civile.page",
-  "lastOk": "2026-12-31T06:54:34.966Z",
+  "lastOk": "2026-12-31T17:23:00.086Z",
   "lastCount": 15,
   "lastAdded": 0,
   "lastError": null,
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {}
  },
  "curia": {
   "label": "Corte di giustizia UE",
   "url": "https://curia.europa.eu/site/rss.jsp?lang=it&secondLang=en",
-  "lastOk": "2026-12-31T06:54:34.966Z",
+  "lastOk": "2026-12-31T17:23:00.086Z",
   "lastCount": 10,
   "lastAdded": 0,
   "lastError": null,
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {}
  },
  "ade": {
   "label": "Agenzia delle Entrate",
   "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=0753fcb1-1a42-4f8c-f40d-02793c6aefb4",
-  "lastOk": "2026-12-31T06:54:34.966Z",
+  "lastOk": "2026-12-31T17:23:00.086Z",
   "lastCount": 20,
-  "lastAdded": 0,
+  "lastAdded": 1,
   "lastError": null,
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {}
  },
  "abf": {
   "label": "Arbitro Bancario Finanziario",
   "url": "https://www.arbitrobancariofinanziario.it/footer/rss/index.html",
-  "lastOk": "2026-12-30T23:49:01.878Z",
+  "lastOk": "2026-12-31T17:23:00.086Z",
   "lastCount": 4,
   "lastAdded": 0,
-  "lastError": "https://www.arbitrobancariofinanziario.it/footer/rss/index.html -> fetch failed",
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastError": null,
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {
    "cache": {
     "https://www.arbitrobancariofinanziario.it/novita/notizia/nuove-decisioni-20112026": [
@@ -259,7 +260,7 @@
   "lastCount": 0,
   "lastAdded": 0,
   "lastError": "https://www.giustizia-amministrativa.it/archivio-in-evidenza-ufficio-massimario -> HTTP 403",
-  "lastAttempt": "2026-12-31T06:54:34.966Z",
+  "lastAttempt": "2026-12-31T17:23:00.086Z",
   "memo": {}
  }
 }

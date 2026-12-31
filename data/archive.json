@@ -1,6 +1,95 @@
 {
- "updatedAt": "2026-12-31T06:54:34.966Z",
+ "updatedAt": "2026-12-31T17:23:00.086Z",
  "items": [
+  {
+   "id": "gu-26G00265",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto-legge",
+   "title": "Disposizioni urgenti in materia di termini normativi.",
+   "subtitle": "Decreto-legge 31 dicembre 2026, n. 244 — G.U. Serie Generale n. 303 del 31-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG",
+   "date": "2026-12-31",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO-LEGGE 31 dicembre 2026, n. 244 Disposizioni urgenti in materia di termini normativi.",
+   "_fa": [],
+   "firstSeen": "2026-12-31T17:23:00.086Z"
+  },
+  {
+   "id": "gu-26G00264",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto-legge",
+   "title": "Proroga di termini in materia di cessioni di mezzi, materiali ed equipaggiamenti nonchè misure in materia di assistenza sanitaria agli sfollati dell'Ucraina.",
+   "subtitle": "Decreto-legge 31 dicembre 2026, n. 245 — G.U. Serie Generale n. 303 del 31-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00264/SG",
+   "date": "2026-12-31",
+   "areas": [
+    "generale"
+   ],
+   "weight": 3,
+   "_ct": " DECRETO-LEGGE 31 dicembre 2026, n. 245 Proroga di termini in materia di cessioni di mezzi, materiali ed equipaggiamenti nonchè misure in materia di assistenza sanitaria agli sfollati dell'Ucraina.",
+   "_fa": [],
+   "firstSeen": "2026-12-31T17:23:00.086Z"
+  },
+  {
+   "id": "gu-26A06806",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto ministeriale",
+   "title": "Adeguamento delle modalità di calcolo dei diritti di usufrutto e delle rendite o pensioni per l'anno 2027.",
+   "subtitle": "Ministero dell'economia e delle finanze - decreto 17 dicembre 2026 — G.U. Serie Generale n. 303 del 31-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06806/SG",
+   "date": "2026-12-31",
+   "areas": [
+    "immobili",
+    "lavoro"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DELL'ECONOMIA E DELLE FINANZE DECRETO 17 dicembre 2026 Adeguamento delle modalità di calcolo dei diritti di usufrutto e delle rendite o pensioni per l'anno 2027.",
+   "_fa": [],
+   "firstSeen": "2026-12-31T17:23:00.086Z"
+  },
+  {
+   "id": "gu-26A06782",
+   "source": "gu-sg",
+   "sourceLabel": "Gazzetta Ufficiale",
+   "kind": "Decreto ministeriale",
+   "title": "Tassi effettivi globali medi. Periodo di rilevazione 1° luglio - 30 settembre 2026. Applicazione dal 1° gennaio al 31 marzo 2027.",
+   "subtitle": "Ministero dell'economia e delle finanze - decreto 23 dicembre 2026 — G.U. Serie Generale n. 303 del 31-12-2026",
+   "summary": "",
+   "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26A06782/SG",
+   "date": "2026-12-31",
+   "areas": [
+    "bancario"
+   ],
+   "weight": 1,
+   "_ct": "MINISTERO DELL'ECONOMIA E DELLE FINANZE DECRETO 23 dicembre 2026 Tassi effettivi globali medi. Periodo di rilevazione 1° luglio - 30 settembre 2026. Applicazione dal 1° gennaio al 31 marzo 2027.",
+   "_fa": [],
+   "firstSeen": "2026-12-31T17:23:00.086Z"
+  },
+  {
+   "id": "ade-n2702026b3821390e2c7aa10096a30d8ec519c8b",
+   "source": "ade",
+   "sourceLabel": "Agenzia delle Entrate",
+   "kind": "Interpello",
+   "title": "Riporto delle perdite – Fusione infragruppo – Disapplicazione delle disposizioni di cui all'articolo 172, commi 7 e ss. del TUIR in presenza di perizia e di versamenti e conferimenti effettuati nel biennio di riferimento (risposta n. 270)",
+   "subtitle": "",
+   "summary": "",
+   "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+270_2026/b3821390-e2c7-aa10-096a-30d8ec519c8b",
+   "date": "2026-12-31",
+   "areas": [
+    "tributario"
+   ],
+   "weight": 1,
+   "firstSeen": "2026-12-31T17:23:00.086Z"
+  },
   {
    "id": "gu-26G00260",
    "source": "gu-sg",
